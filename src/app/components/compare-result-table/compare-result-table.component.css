@@ -1,0 +1,218 @@
+.component-container {
+  background-color: white;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 5px;
+  margin: 0 auto 20px;
+}
+
+.loading-spinner {
+  margin: auto;
+}
+.loading-container {
+  text-align: center;
+  width: 800px;
+}
+
+.resultSite {
+  display: block;
+  text-align: center;
+  margin: 5px 0;
+}
+
+.compare-result-row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 18px;
+  padding: 25px 15px;
+  overflow: hidden;
+  border-bottom: 1px solid #c2c2c2;
+}
+
+.flex-even {
+  flex-basis: 33%;
+}
+
+.site-details,
+.site-details a {
+  color: black;
+  text-align: left;
+}
+
+.price-details {
+  text-align: center;
+}
+
+.finance-details {
+  text-align: right;
+}
+
+.compare-result-row p {
+  margin: 0;
+}
+
+.compare-result-row.NOTFOUND {
+  opacity: 0.3;
+}
+
+.compare-result-row:hover {
+  background-color: lightgray;
+}
+
+.result-action a mat-icon {
+  vertical-align: middle;
+  align-self: center;
+  font-size: 30px;
+  color: black;
+  width: auto;
+  height: auto;
+  margin: 0 10px;
+}
+
+.table-container {
+  margin: auto;
+  max-width: 900px;
+}
+
+.resultSite img {
+  width: 100%;
+  display: block;
+}
+
+.trust-pilot-details {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trust-pilot-details svg {
+  width: 20px;
+  height: auto;
+  margin-right: 5px;
+}
+
+/* REVAMP */
+
+.result-table-header-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px;
+  background-color: #eff6f8;
+
+  padding: 30px 20px;
+  margin: 0 auto;
+}
+
+.result-table-header-container .table-header {
+  position: relative;
+  padding: 5px;
+  width: 150px;
+  box-sizing: border-box;
+}
+
+.result-table-header-container .dealer-table-header {
+  width: 200px;
+}
+
+.result-table-header-container .table-header h3 {
+  font-weight: bold;
+  font-size: 23px;
+  text-align: center;
+  margin: 0;
+  line-height: 100%;
+}
+
+.result-table-header-container .table-header mat-icon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  /* left: 100%; */
+  transform: translate(50%, -50%);
+  cursor: pointer;
+}
+
+.result-cell {
+  width: 150px;
+  padding: 5px;
+  text-align: center;
+}
+
+.result-cell mat-icon {
+  margin: 5px auto;
+  font-size: 30px;
+}
+
+.price-cell p {
+  font-size: 25px;
+}
+
+.price-button {
+  width: 100%;
+}
+
+.table-sub-header {
+  font-size: 20px;
+  margin: 0;
+  padding: 10px 0;
+  box-sizing: border-box;
+}
+
+.inactive {
+  opacity: 0.1;
+}
+
+@media only screen and (max-width: 1300px) {
+  .component-container {
+    display: block;
+  }
+
+  .loading-container {
+    width: auto;
+  }
+}
+
+@media only screen and (max-width: 750px) {
+  .table-container {
+    width: 100%;
+  }
+
+  .trust-pilot-details svg {
+    width: 13px;
+  }
+
+  .trust-pilot-details p {
+    font-size: 13px;
+  }
+
+  .result-table-header-container .table-header,
+  .result-cell {
+    width: 70px;
+  }
+
+  .result-cell mat-icon {
+    font-size: 20px;
+  }
+
+  .result-cell p {
+    font-size: 15px;
+  }
+
+  .price-cell p {
+    font-size: 15px;
+  }
+
+  .result-table-header-container .table-header h3 {
+    font-size: 18px;
+  }
+
+  .table-sub-header {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .loading-container {
+    width: auto;
+  }
+}

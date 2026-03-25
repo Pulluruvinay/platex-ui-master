@@ -1,0 +1,159 @@
+.plateopedia-search-input-sizing {
+  width: 450px !important;
+  height: 95px !important;
+  max-width: 450px !important;
+  min-width: 0px !important;
+}
+
+@media only screen and (max-width: 600px) {
+  .plateopedia-search-input-sizing {
+    width: 325px !important;
+    height: 65px !important;
+    max-width: 325px !important;
+    min-width: 0px !important;
+  }
+}
+
+.p-search-cont {
+  padding: 10px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #f4f4f4;
+  height: auto !important;
+}
+
+.lsb-container {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+
+  &.filters-menu {
+    padding-top: 10px;
+    justify-content: flex-start;
+  }
+}
+
+.letter-section-button,
+.filter-button {
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: none;
+  margin: 0;
+
+  &.disabled {
+    opacity: 0.6;
+    box-shadow: none;
+    cursor: default !important;
+  }
+
+  .icon {
+    margin-right: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    mat-icon {
+      font-size: 20px;
+      width: auto;
+      height: auto;
+      color: #a9a9a9;
+    }
+  }
+}
+
+.letter-section-button {
+  cursor: pointer;
+  flex: 1 1 auto;
+  color: white;
+  background-color: #cbcbcb;
+  box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.15);
+
+  &.active {
+    background-color: #ffc72c;
+    color: black;
+  }
+}
+
+.filter-button {
+  flex: 1 1 0;
+  height: 100%;
+  cursor: pointer;
+  color: black;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin: 0;
+  background: #fff;
+  border: 1px solid #535353;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  max-width: fit-content;
+  padding: 2px 10px 2px 5px;
+  cursor: pointer;
+  border-radius: 3px;
+
+  span {
+    line-height: 100%;
+  }
+
+  &.active {
+    background-color: #ffc72c;
+    color: black;
+    border: 1px solid #ffc72c;
+
+    .icon {
+      mat-icon {
+        color: black;
+      }
+    }
+  }
+
+  &.disabled {
+    opacity: 0.6;
+    border: none !important;
+    text-decoration: line-through;
+  }
+}
+
+::ng-deep {
+  .indi_letter_button {
+    span.mat-button-wrapper {
+      color: #b9b9b9;
+    }
+  }
+
+  @media only screen and (min-width: 750px) {
+    .indi_letter_button {
+      span.mat-button-wrapper {
+        font-size: 17px;
+      }
+    }
+  }
+
+  .activeIndi {
+    font-weight: bold !important;
+    span.mat-button-wrapper {
+      color: black;
+      font-weight: bold !important;
+      font-size: 17px !important;
+    }
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .p-search-cont {
+    padding: 5px;
+
+    .letter-section-button,
+    .filter-button {
+      padding: 3px 10px;
+    }
+  }
+}

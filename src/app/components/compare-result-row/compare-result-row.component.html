@@ -1,0 +1,173 @@
+<div class="compare-result-row-container">
+  <!-- RESULT ROW -->
+  <div class="compare-result-row {{ result.status_class }}">
+    <!-- SUPPLIER DETAILS -->
+    <div class="site-details dealer-result-cell result-cell">
+      <div class="resultSite">
+        <p class="compare-site-name-text">
+          {{ result.viewName
+          }}<span class="title-accent">{{ result.domainSuffix }}</span>
+        </p>
+      </div>
+
+      <!-- MOBILE TRUST PILOT -->
+      <div class="">
+        <div class="trust-pilot-details result-cell" (click)="openTPLink()">
+          <div class="image-container">
+            <img src="{{ trustPilotScoreImage() }}" />
+            <span
+              >{{ result.trustPilotRatingCount | number: "1.0-0" }} reviews on
+              Trustpilot</span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEW ROW -->
+
+    <div class="result-cell desktop-only">
+      <div class="desktop-only">
+        <div *ngIf="result.price >= 0; else notAvailable">
+          <p>
+            {{ result.price | currency: "GBP" }}
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="result-cell desktop-only"
+      [ngClass]="{ inactive: !includeTransfer }"
+    >
+      <div class="desktop-only">
+        <div *ngIf="result.transferService >= 0; else notAvailable">
+          <p>
+            {{ result.transferService / 100 | currency: "GBP" }}
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="result-cell desktop-only"
+      [ngClass]="{ inactive: !includePhysical }"
+    >
+      <div class="desktop-only">
+        <div *ngIf="result.physicalPlatePrice >= 0; else notAvailable">
+          <p>
+            {{ result.physicalPlatePrice / 100 | currency: "GBP" }}
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MOBILE -->
+
+    <div class="large-result-cell mobile-only">
+      <div class="cell-detail">
+        <mat-icon data-nosnippet
+          *ngIf="result.price >= 0; else notAvailable"
+          style="color: green"
+          >check_circle_outline</mat-icon
+        >
+        <p>
+          <span>Certificate Only</span>
+          <span *ngIf="result.price >= 0"
+            >: {{ result.price | currency: "GBP" }}</span
+          >
+        </p>
+      </div>
+
+      <div class="cell-detail" [ngClass]="{ inactive: !includeTransfer }">
+        <mat-icon data-nosnippet
+          *ngIf="result.transferService >= 0; else notAvailable"
+          style="color: green"
+          >check_circle_outline</mat-icon
+        >
+        <p>
+          <span>Transfer Service</span>
+          <span *ngIf="result.transferService >= 0"
+            >: {{ result.transferService / 100 | currency: "GBP" }}</span
+          >
+        </p>
+      </div>
+
+      <div class="cell-detail" [ngClass]="{ inactive: !includePhysical }">
+        <mat-icon data-nosnippet
+          *ngIf="result.physicalPlatePrice >= 0; else notAvailable"
+          style="color: green"
+          >check_circle_outline</mat-icon
+        >
+        <p>
+          <span>Physical Plates</span>
+          <span *ngIf="result.physicalPlatePrice >= 0"
+            >: {{ result.physicalPlatePrice / 100 | currency: "GBP" }}</span
+          >
+        </p>
+      </div>
+
+      <!-- PRICE -->
+      <div class="result-cell price-cell">
+        <button
+          *ngIf="result.status_class != 'NOTFOUND'; else noPrice"
+          mat-raised-button
+          [disabled]="result.status_class == 'NOTFOUND'"
+          class="price-button"
+          [color]="'accent'"
+          style="color: white; background-color: #57b2cb"
+          (click)="gotoSite()"
+        >
+          <p *ngIf="result.total > 0; else poa">
+            {{ result.total | currency: "GBP" }}
+          </p>
+          <ng-template #poa>
+            <p>POA</p>
+          </ng-template>
+        </button>
+        <ng-template #noPrice>
+          <div>N/A</div>
+        </ng-template>
+      </div>
+    </div>
+
+    <!-- END MOBILE -->
+
+    <!-- PRICE -->
+    <div class="result-cell price-cell desktop-only">
+      <button
+        *ngIf="result.status_class != 'NOTFOUND'; else noPrice"
+        mat-raised-button
+        [disabled]="result.status_class == 'NOTFOUND'"
+        class="price-button"
+        [color]="'accent'"
+        style="color: white; background-color: #57b2cb"
+        (click)="gotoSite()"
+      >
+        <p *ngIf="result.total > 0; else poa">
+          {{ result.total | currency: "GBP" }}
+        </p>
+        <ng-template #poa>
+          <p>POA</p>
+        </ng-template>
+      </button>
+      <ng-template #noPrice>
+        <div>N/A</div>
+      </ng-template>
+    </div>
+  </div>
+  <div *ngIf="result.message" style="text-align: center">
+    <div style="padding: 5px">
+      <mat-icon data-nosnippet style="display: block; margin: auto; color: orange"
+        >warning</mat-icon
+      >
+    </div>
+    <p style="text-align: center">
+      {{ result.message }}
+    </p>
+  </div>
+</div>
+
+<ng-template #notAvailable>
+  <mat-icon data-nosnippet style="color: red">highlight_off</mat-icon>
+</ng-template>

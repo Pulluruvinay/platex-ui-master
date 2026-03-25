@@ -1,0 +1,9 @@
+.listing-image {max-height: 250px;}
+.listing-container{max-width: 270px}
+.listing-card {max-width: 300px;}
+
+@media only screen and (max-width: 768px) {
+    .listing-image {max-height: 180px;}
+    .listing-container{max-width: 200px}
+    .listing-card {max-width: 230px;}
+}

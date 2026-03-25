@@ -1,0 +1,146 @@
+/* ::ng-deep .mat-dialog-container {
+  background-color: white;
+  color: black;
+}
+
+.modal-content-container {
+  max-width: 550px;
+  margin: auto;
+}
+
+.modal-header {
+  text-align: center;
+  font-size: 25px;
+}
+
+.modal-content {
+  border-top: 1px solid #f2f2f2;
+  border-bottom: 1px solid #f2f2f2;
+  padding: 25px 15px;
+}
+
+.plate-information {
+  text-align: justify;
+  font-size: 16px;
+  margin: 35px auto 0;
+  width: 70%;
+}
+
+table {
+  width: 100%;
+}
+
+th,
+td {
+  text-align: center;
+  padding: 15px;
+  background: white;
+  color: black;
+}
+
+.plate-information strong {
+  font-size: 16px;
+  vertical-align: bottom;
+}
+
+@media only screen and (max-width: 650px) {
+  .plate-information {
+    width: 90%;
+  }
+} */
+
+::ng-deep .mat-dialog-container {
+  background-color: #ffc72c;
+  padding: 10px;
+  width: auto;
+  margin: auto;
+}
+
+.modal-content-container {
+  width: 375px;
+  height: 500px;
+  background-color: white;
+  color: black;
+  border: 2px solid slategrey;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-content-container .card-header {
+  width: fit-content;
+  background-color: slategrey;
+  border-bottom-right-radius: 20px;
+  padding: 0 10px;
+}
+
+.modal-content-container .card-header h3 {
+  margin: 10px 5px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.modal-content-container .plate-container {
+  margin: 20px auto;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stats-container {
+  /* background-color: slategrey; */
+}
+
+.stat {
+  display: flex;
+  margin: 5px 0;
+}
+
+.stat-detail {
+  padding: 10px;
+  font-weight: bold;
+  font-size: 18px;
+  text-align: center;
+  border-top-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.stat-key {
+  width: 150px;
+  background-color: #ffc72c;
+  color: black;
+  margin: 0;
+}
+
+.stat-value {
+  width: 100px;
+  background-color: slategrey;
+  color: white;
+  margin: 0 5px;
+}
+
+.action-buttons {
+  flex: 1 1 auto;
+  margin: 0 5px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  min-height: 50px;
+}
+
+.action-buttons button {
+  margin: 0 5px;
+}
+
+@media only screen and (max-width: 500px) {
+  .modal-content-container {
+    width: 100%;
+    height: 500px;
+  }
+
+  .stat {
+    margin: 5px auto;
+  }
+}

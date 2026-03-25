@@ -1,0 +1,115 @@
+<div class="component-container">
+  <ng-container *ngIf="isSearching; else noSearch">
+    <ng-container *ngIf="searching; else showResults">
+      <div class="loading-container"></div>
+    </ng-container>
+    <ng-template #showResults>
+      <ng-container *ngIf="results && noresults; else failedSearch">
+        <div>
+          <div>
+            <p class="table-sub-header">
+              <span style="font-weight: bold" class="accent-text">{{
+                compareResultCount()
+              }}</span>
+              Offers found for {{ plate }}
+            </p>
+          </div>
+          <div class="desktop-only">
+            <div class="result-table-header-container">
+              <div class="table-header dealer-table-header">
+                <h3>Supplier</h3>
+              </div>
+
+              <!-- <div class="table-header">
+                <h3>Rating</h3>
+                <mat-icon data-nosnippet
+                  style="color: #4e9cb1"
+                  matTooltipClass="info-tooltip"
+                  matTooltip="The number of reviews received by TrustPilot and their rating."
+                  >info</mat-icon
+                >
+              </div> -->
+
+              <div class="table-header">
+                <h3>Certificate Only</h3>
+                <mat-icon data-nosnippet
+                  style="color: #4e9cb1"
+                  matTooltipClass="info-tooltip"
+                  matTooltip="TBD"
+                  >info</mat-icon
+                >
+              </div>
+
+              <div class="table-header">
+                <h3 [ngClass]="{ inactive: !includeTransfer }">
+                  Transfer<br />Service
+                </h3>
+                <mat-icon data-nosnippet
+                  style="color: #4e9cb1"
+                  matTooltipClass="info-tooltip"
+                  matTooltip="The supplier offers a service to complete the documentations and handle the transfer process of the chosen registration to your selected vehicle.  When complete the DVLA will issue a new V5/V5C displaying the new registration associated with your vehicle."
+                  >info</mat-icon
+                >
+              </div>
+
+              <!-- <div class="table-header">
+                <h3>Finance<br />Available</h3>
+                <mat-icon data-nosnippet
+                  style="color: #4e9cb1"
+                  matTooltipClass="info-tooltip"
+                  matTooltip="The supplier is able to offer the price of the a registration to be splitover a chosen period.  In some cases 6 and 12 month finance plans may be interest free.  Please see supplier for further details."
+                  >info</mat-icon
+                >
+              </div> -->
+
+              <div class="table-header">
+                <h3 [ngClass]="{ inactive: !includePhysical }">
+                  Physical Plates
+                </h3>
+                <mat-icon data-nosnippet
+                  style="color: #4e9cb1"
+                  matTooltipClass="info-tooltip"
+                  matTooltip="TBD"
+                  >info</mat-icon
+                >
+              </div>
+
+              <div class="table-header" style="width: 150px">
+                <h3>Total</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="results-container">
+            <ng-container *ngFor="let result of results">
+              <pla-compare-result-row
+                [includeTransfer]="includeTransfer"
+                [includePhysical]="includePhysical"
+                [result]="result"
+              ></pla-compare-result-row>
+            </ng-container>
+
+            <ng-container *ngFor="let result of noresults">
+              <pla-compare-result-row
+                [result]="result"
+              ></pla-compare-result-row>
+            </ng-container>
+          </div>
+        </div>
+      </ng-container>
+      <ng-template #failedSearch>
+        <div style="text-align: center">
+          <p>Sorry!</p>
+          <p>
+            {{ errorMessage }}
+          </p>
+        </div>
+      </ng-template>
+    </ng-template>
+  </ng-container>
+  <ng-template #noSearch>
+    <div class="section">
+      <h1 style="text-align: center">No Registration Provided.</h1>
+    </div>
+  </ng-template>
+</div>

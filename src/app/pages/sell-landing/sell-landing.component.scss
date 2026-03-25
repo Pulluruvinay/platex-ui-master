@@ -1,0 +1,40 @@
+.card-image {
+  // min-height: 160px;
+}
+
+.card-body {
+  min-height: 80px;
+}
+
+.sp-dots {display: none;}
+@media screen and (max-width: 1300px) {
+.sp-dots {display: block;}
+}
+
+@media screen and (max-width: 768px) {
+  .card-image {
+    max-width: 140px;
+    min-height: 80px;
+    max-height: 80px;
+    object-fit: contain;
+  }
+
+  .card-body {
+    min-height: 0px;
+  }
+}
+
+.sp.swiper {
+  .swiper-slide {
+    display: flex;
+    align-items: center;
+  }
+}
+
+::ng-host {
+  .wlop .swiper-slide {
+    height: 100% !important;
+    flex: fill;
+    margin-top: 0;
+  }
+}

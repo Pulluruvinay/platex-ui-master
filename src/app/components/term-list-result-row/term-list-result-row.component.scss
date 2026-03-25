@@ -1,0 +1,92 @@
+/* NEW */
+.result-row-container:not(.last) {
+  border-bottom: 1px solid #cbcbcb;
+}
+
+.result-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  // padding: 5px 0;
+}
+
+.result-row td {
+  /* background-color: turquoise; */
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.no-padding {
+  padding: 0 !important;
+}
+
+td.flex-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.price-container {
+  /* min-width: 65px; */
+  min-width: 90px;
+}
+
+.price-container p {
+  margin: 0;
+}
+
+.price-field {
+  font-size: 16px;
+  /* font-size: 11px; */
+  margin: 0;
+  font-weight: bold;
+  text-align: center;
+}
+
+.actions-field {
+  flex: 0.5 1 auto;
+  padding: 5px 5px 5px 0 !important;
+}
+
+.term-data {
+  border-bottom: 1px solid #f2f2f2;
+  padding: 0 10px 10px;
+
+  .term-type {
+    color: #800020;
+    font-size: 12px;
+    margin-left: 5px;
+  }
+
+  span {
+    line-height: 18px;
+    font-size: 15px;
+    font-weight: 600;
+    vertical-align: middle;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .term {
+    font-weight: bold;
+    font-size: 25px;
+  }
+
+  .definition-container {
+    margin-left: 10px;
+  }
+
+  .definition {
+  }
+}
+
+@media only screen and (max-width: 650px) {
+  .term-data {
+    .term {
+      font-weight: bold;
+      font-size: 18px;
+    }
+  }
+}

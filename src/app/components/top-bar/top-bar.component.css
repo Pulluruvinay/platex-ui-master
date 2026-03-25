@@ -1,0 +1,23 @@
+.container {
+  background: rgb(50, 123, 141);
+  background: linear-gradient(
+    120deg,
+    #327b8d 15%,
+    #4e9cb1 15%,
+    #4e9cb1 35%,
+    #3b8b9f 35%,
+    #3b8b9f 70%,
+    #327b8d 70%,
+    #327b8d 100%
+  );
+
+  width: 100%;
+  padding: 10px 20px;
+  box-sizing: border-box;
+}
+
+.container p {
+  margin: 0;
+  font-size: 18px;
+  color: white;
+}

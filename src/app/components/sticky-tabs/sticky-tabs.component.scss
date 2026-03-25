@@ -1,0 +1,67 @@
+#sticky-bby {
+  overflow-x: hidden; // Hides the horizontal scrollbar
+}
+
+.cc-container {
+  overflow-x: auto; // Allow horizontal scrolling to still be functional
+  -ms-overflow-style: none; // For Internet Explorer 10+
+  scrollbar-width: none; // For Firefox
+}
+
+.cc-container::-webkit-scrollbar {
+  display: none; // Hides the scrollbar for webkit-based browsers (Chrome, Safari, etc.)
+}
+
+#sticky-bby {
+  ::-webkit-scrollbar {
+    display: none !important;
+    width: 3px;
+    height: 3px;
+  }
+
+  /* Track */
+  ::-webkit-scrollbar-track {
+    display: none !important;
+    background: #fff;
+  }
+
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    display: none !important;
+    background: #dee2e6;
+  }
+
+  /* Handle on hover */
+  ::-webkit-scrollbar-thumb:hover {
+    display: none !important;
+    background: #cbced1;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  #sticky-bby {
+    ::-webkit-scrollbar {
+      display: none !important;
+      width: 0px;
+      height: 0px;
+    }
+
+    /* Track */
+    ::-webkit-scrollbar-track {
+      display: none !important;
+      background: #f1f1f1;
+    }
+
+    /* Handle */
+    ::-webkit-scrollbar-thumb {
+      display: none !important;
+      background: #f1f1f1;
+    }
+
+    /* Handle on hover */
+    ::-webkit-scrollbar-thumb:hover {
+      display: none !important;
+      background: #f1f1f1;
+    }
+  }
+}

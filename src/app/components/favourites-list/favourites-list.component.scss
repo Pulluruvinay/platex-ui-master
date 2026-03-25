@@ -1,0 +1,58 @@
+.component-container {
+  height: 100%;
+  box-sizing: border-box;
+
+  .card {
+    height: calc(100% - 20px);
+  }
+
+  h2 {
+    line-height: 30px;
+    margin: 10px auto;
+    text-decoration: underline;
+    text-decoration-color: #e2e2e2;
+    text-underline-offset: 2px;
+  }
+
+  .favourite-row {
+    box-sizing: border-box;
+    padding: 7px 5px;
+    height: 81px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .favourite-row .container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .favourite-row-border:not(:last-of-type) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  .favourite-detail {
+    display: flex;
+    justify-content: space-between;
+    padding: 2px 0 0;
+  }
+
+  .price-cell {
+    display: flex;
+    align-items: center;
+  }
+
+  .price-field {
+    font-size: 12px;
+    margin: 0;
+    /* font-weight: bold; */
+    line-height: 100%;
+    text-align: center;
+  }
+  .favourite-cell span {
+    font-size: 10px;
+    cursor: pointer;
+    line-height: 100%;
+  }
+}

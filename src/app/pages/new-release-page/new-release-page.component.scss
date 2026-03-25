@@ -1,0 +1,183 @@
+.selectableYear {
+  background-color: #fff;
+  color: #b9b9b9;
+
+  min-width: 40px;
+  width: 40px;
+  max-width: 40px;
+  height: 40px;
+  border: 1px solid #5f5f5f;
+}
+.selectableYear:hover {
+  color: #000;
+}
+.selectableYear.selectedYear {
+  background-color: #ffc72c;
+  color: black;
+  border: 1px solid #000;
+
+  width: 80px;
+  min-width: 80px;
+  max-width: 80px;
+}
+
+.page {
+  --image-even: 50% - 0.75rem;
+  --image-odd: 66% - 0.25rem;
+  --result-even: 50% - 0.75rem;
+  --result-odd: 33% - 1rem;
+
+  --quarter-plate: calc(25% - 1rem);
+  --third-plate: calc(33% - 1rem);
+  --half-plate: calc(50% - 1rem);
+  --full-plate: 100%;
+
+  .result-image-container {
+    max-width: calc(var(--image-even));
+    width: 100%;
+  }
+  .result-list-container {
+    max-width: calc(var(--result-even));
+    width: 100%;
+  }
+  .plate-result-container {
+    max-width: var(--quarter-plate);
+    min-width: var(--quarter-plate);
+  }
+  .result-list-container {
+    .plate-result-container {
+      max-width: var(--half-plate);
+    }
+  }
+
+  @media screen and (max-width: 1254px) {
+    .result-image-container {
+      max-width: calc(var(--image-odd));
+    }
+    .result-list-container {
+      max-width: calc(var(--result-odd));
+    }
+    .plate-result-container {
+      max-width: var(--third-plate);
+      min-width: var(--third-plate);
+    }
+    .result-list-container {
+      .plate-result-container {
+        max-width: var(--full);
+      }
+    }
+  }
+
+  @media screen and (max-width: 1008px) {
+    .result-image-container {
+      max-width: 100%;
+    }
+    .result-list-container {
+      max-width: 100%;
+    }
+    .plate-result-container {
+      max-width: var(--half-plate);
+      min-width: var(--half-plate);
+    }
+    .result-list-container {
+      .plate-result-container {
+        max-width: var(--full);
+      }
+    }
+  }
+
+  @media screen and (max-width: 992px) {
+    .result-image-container {
+      max-width: calc(var(--image-odd));
+    }
+    .result-list-container {
+      max-width: calc(var(--result-odd));
+    }
+    .plate-result-container {
+      max-width: var(--third-plate);
+      min-width: var(--third-plate);
+    }
+    .result-list-container {
+      .plate-result-container {
+        max-width: var(--full-plate);
+      }
+    }
+  }
+
+  @media screen and (max-width: 903px) {
+    .result-image-container {
+      max-width: calc(var(--image-odd));
+    }
+    .result-list-container {
+      max-width: calc(var(--result-odd));
+    }
+    .plate-result-container {
+      max-width: var(--third-plate);
+      min-width: var(--third-plate);
+    }
+    .result-list-container {
+      .plate-result-container {
+        max-width: var(--full-plate);
+      }
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .result-image-container {
+      max-width: 100%;
+    }
+    .result-list-container {
+      max-width: 100%;
+    }
+    .plate-result-container {
+      max-width: var(--half-plate);
+      min-width: var(--half-plate);
+    }
+    .result-list-container {
+      .plate-result-container {
+        max-width: var(--full-plate);
+      }
+    }
+  }
+
+  @media screen and (max-width: 723px) {
+    .result-image-container {
+      max-width: 100%;
+    }
+    .result-list-container {
+      max-width: 100%;
+    }
+    .plate-result-container {
+      max-width: var(--third-plate);
+      min-width: var(--third-plate);
+    }
+    .result-list-container {
+      .plate-result-container {
+        max-width: var(--full-plate);
+      }
+    }
+  }
+
+  @media screen and (max-width: 546px) {
+    --quarter-plate: calc(25% - 1rem);
+    --third-plate: calc(33% - 1rem);
+    --half-plate: calc(50% - .5rem);
+    --full-plate: 100%;
+
+    .result-image-container {
+      max-width: 100%;
+    }
+    .result-list-container {
+      max-width: 100%;
+    }
+    .plate-result-container {
+      max-width: var(--half-plate);
+      min-width: var(--half-plate);
+    }
+    .result-list-container {
+      .plate-result-container {
+        max-width: var(--half-plate);
+      }
+    }
+  }
+}

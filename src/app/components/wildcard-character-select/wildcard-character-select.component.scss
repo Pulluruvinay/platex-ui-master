@@ -1,0 +1,177 @@
+.component-container {
+  background-color: white;
+}
+
+.character-select {
+  width: 55px;
+  margin: 10px 2px;
+}
+
+.search-area {
+  padding: 40px 10px 5px;
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.character-options {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.character-options.full-width {
+  width: 100%;
+}
+
+::ng-deep mat-form-field.character-select .mat-form-field-flex {
+  padding: 0 5px;
+}
+
+.byo-container {
+  display: flex;
+  justify-content: center;
+  flex: 1 1 auto;
+  height: 100%;
+}
+
+.plate-select-container {
+  font-family: "UKRegExtended" !important;
+  margin: 5px 2px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  display: flex;
+  justify-content: center;
+  width: 40px;
+  text-align: center;
+  font-size: 25px;
+  // background-color: #f9cd27;
+}
+
+.plate-select-container.text {
+  width: 30px;
+
+  // INITIALS
+  width: 40px;
+  font-size: 30px;
+  margin: 5px 10px;
+  // END
+}
+
+select.plate-select {
+  background-image: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="utf-8"?><svg viewBox="10.487 13.181 32 24" xmlns="http://www.w3.org/2000/svg"><polygon points="10.487 13.181 42.487 13.181 26.487 37.181" style="fill: rgb(235, 235, 235); stroke: rgb(203, 203, 203);"/></svg>');
+  background-origin: content-box;
+  background-repeat: no-repeat;
+  background-position: 50% calc(100% + 9px);
+  padding: 2px 0px 13px;
+}
+
+select.plate-select {
+  text-indent: 0;
+
+  &.safari-dropdown {
+    text-indent: 11px;
+  }
+}
+
+@media (pointer: coarse) {
+  @media only screen and (max-width: 768px) {
+    select.plate-select {
+      text-indent: 0;
+
+      &.safari-dropdown {
+        // only do this if touchscreen!
+        text-indent: 0px;
+      }
+    }
+  }
+}
+
+input.plate-select {
+  padding: 0px;
+}
+
+select.plate-select,
+input.plate-select {
+  font-family: "UKRegExtended" !important;
+  appearance: none;
+  border: none;
+  background-size: 15px 7px;
+  line-height: 37px;
+  text-transform: uppercase;
+  text-align: center;
+  text-align-last: center;
+  -ms-text-align-last: center;
+  text-align: -moz-center;
+  text-align: -webkit-center;
+  background-color: transparent;
+  cursor: pointer;
+  color: black;
+  outline: black;
+  /* background-color: cyan; */
+}
+
+.plate-select option {
+  font-size: 15px;
+  color: black;
+  text-align: center;
+}
+
+::ng-deep .mat-select-arrow {
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 5px solid;
+  margin: 0 4px;
+}
+
+.searchButton {
+  border: none;
+  background: white;
+  color: black;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+
+.searchIcon {
+  color: #000;
+  font-size: 30px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  vertical-align: middle;
+  margin: 0 0 0 5px;
+
+  .mat-icon {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    font-size: 30px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .plate-select-container {
+    width: 35px !important;
+    font-size: 23px !important;
+
+    select.plate-select,
+    input.plate-select {
+      line-height: 35px;
+      background-position: 50% 100%;
+      padding: 0 0 5px 0;
+      margin: 0;
+    }
+  }
+}

@@ -1,0 +1,711 @@
+<div class="w-100">
+  <div class="w-100">
+    <div class="d-block d-md-block content-container extended mt-0 mt-md-5">
+      <div class="px-0 px-md-2 w-100 mx-auto" style="max-width: 1000px">
+        <div class="px-4 px-md-3 mt-4">
+          <h1 class="fs-md-26 fs-mb-24 lh-sm fw-bolder text-start text-md-center h-mb">
+            The Number Plate Portal - We Search, You Compare
+          </h1>
+
+          <div class="h-mb">
+            <div class="">
+              <div class="mx-auto" style="max-width: 400px">
+                <p class="mb-1 lh-sm fw-normal fs-md-14 fs-mb-13">
+                  What can we find for you?
+                </p>
+              </div>
+              <div
+                class="mb-3 mx-auto d-flex align-items-stretch justify-content-between border border-1 rounded-2 overflow-hidden"
+                style="
+                  border-color: #0e2b33 !important;
+                  background-color: #0e2b33;
+                  max-width: 400px;
+                ">
+                <div class="bg-white w-100 p-1">
+                  <pla-new-search-input [canUsePredictive]="true" [customChangerClasses]="
+                      'custom-placeholder fs-md-18 fs-mb-18 position-absolute top-50 start-0 end-0 w-100 translate-middle-y'
+                    " [changingPlaceholder]="true" [placeholder]="''"
+                                        [searchTrigger]="searchTrigger"></pla-new-search-input>
+                </div>
+                <button (click)="searchTrigger.emit()" style="background-color: #0e2b33; max-width: 56px"
+                        class="w-100 fs-md-12 fs-mb-12 btn text-white d-flex align-items-center justify-content-center px-2 rounded-0 gap-1">
+                  <mat-icon data-nosnippet class="">search</mat-icon>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <p class="lh-base fw-light fs-md-18 fs-mb-16 text-start text-md-center mb-2">
+            With PlateX, you can search the entire market for registrations
+            using the industry's most advanced search tool.
+            <br/>
+            Simply enter anything, and we'll do the searching. When you find a
+            plate you like, use our free price comparison to get the best deal.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- <pla-search-loader></pla-search-loader> -->
+
+    <div *ngIf="false" class="s-spacing"></div>
+
+    <div *ngIf="false" class="p-4 mb-4" style="background: #faf1ed">
+      <div class="content-container extended">
+        <div class="px-4 container-fluid">
+          <div class="row">
+            <div class="col-12 col-lg-8 order-1 order-lg-0 text-start">
+              <p class="fs-md-26 fs-mb-24 lh-sm fw-bolder mb-3">
+                The Perfect Gift This Festive Season
+              </p>
+
+              <p class="lh-sm fw-light fs-md-16 fs-mb-14 mb-4">
+                As the holiday season approaches, consider giving a gift that
+                stands out from the ordinary. A private number plate is more
+                than just a practical accessory—it’s a personalised statement
+                that resonates all year round. Whether it’s a loved one’s
+                initials, a nod to their favourite hobby, or a meaningful word
+                that marks a special memory, a custom registration makes for a
+                truly distinctive present.
+              </p>
+
+              <p class="fs-md-20 fs-mb-18 lh-sm fw-normal mb-2">
+                Why a Private Plate for Christmas?
+              </p>
+              <ul class="mb-4">
+                <li>
+                  <p class="lh-sm fw-light fs-md-16 fs-mb-14 mb-2">
+                    <strong class="fw-bolder">Uniquely Personal:</strong> Tailor
+                    the plate to reflect the recipient’s identity, interests, or
+                    significant dates.
+                  </p>
+                </li>
+                <li>
+                  <p class="lh-sm fw-light fs-md-16 fs-mb-14 mb-2">
+                    <strong class="fw-bolder">Long-Lasting Impact:</strong>
+                    Unlike seasonal items, a cherished registration endures,
+                    reminding them of your thoughtfulness each time they hit the
+                    road.
+                  </p>
+                </li>
+                <li>
+                  <p class="lh-sm fw-light fs-md-16 fs-mb-14 mb-0">
+                    <strong class="fw-bolder">Memorable and Special:</strong>
+                    Break away from the predictable and surprise them with
+                    something that feels genuinely personal and unforgettable.
+                  </p>
+                </li>
+              </ul>
+              <p class="lh-sm fw-light fs-md-16 fs-mb-14 mb-0">
+                This festive season, discover how PlateX simplifies the search
+                for a meaningful gift. By comparing prices, exploring
+                wide-ranging designs, and utilising our intuitive filters,
+                you’ll find the perfect private plate that captures the spirit
+                of the holidays and shows how much you care.
+              </p>
+            </div>
+            <div class="order-0 order-lg-1 col-12 col-lg-4">
+              <div class="w-100 h-100 d-flex align-items-center justify-content-center pt-0 pb-5 pb-lg-0 pt-lg-0">
+                <img src="https://cdn.platex.co.uk/pages/landing/S4NTA_min.png" alt="Santa plate"
+                     class="d-block w-100 mx-auto" style="max-width: 450px"/>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="false" class="s-spacing"></div>
+
+    <div *ngIf="false" class="container-fluid mb-4">
+      <div class="row">
+        <div class="content-container extended py-3">
+          <div class="container-fluid w-100 px-4">
+            <div class="row px-0">
+              <p class="px-4 fs-md-26 fs-mb-24 lh-sm fw-bolder text-center h-mb">
+                {{ xmasFeatured.title }}
+              </p>
+            </div>
+            <div class="px-0 row">
+              <div class="mx-auto w-100">
+                <pla-featured-plates [flex]="false" [featureType]="xmasFeatured" [showTitle]="false"
+                                     [priceFontSize]="16" [maxCount]="10" [sortBy]="'price'"
+                                     [plateClass]="'flat shaded'"
+                                     [mobileTiny]="false" [plateSize]="'nr-s'"
+                                     [showIndex]="false"></pla-featured-plates>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="s-spacing"></div>
+
+    <div>
+      <div class="content-container extended">
+        <div class="w-100 px-0">
+          <div class="px-4">
+            <p class="fs-md-26 fs-mb-24 lh-sm fw-bolder text-start h-mb">
+              How It Works?
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-container extended">
+        <div class="w-100 px-4 px-md-0">
+          <div class="px-4 py-2 container-fluid" style="background: #f7f7f7">
+            <!-- DESKTOP -->
+            <div class="d-none d-md-flex row">
+              <ng-container *ngFor="let card of cards">
+                <div class="col-4 px-0">
+                  <div class="d-flex flex-fill mb-3 p-2">
+                    <div
+                      class="px-3 py-3 h-100 d-flex align-items-center justify-content-start justify-content-md-between flex-column bg-white rounded-3 shadow-sm mx-auto" style="max-width: 330px">
+                      <div class="w-100 d-flex align-items-center justify-content-between mb-3">
+                        <p style="color: #0a6077"
+                           class="lh-1 w-20 h-100 flex-fill my-0 fs-mb-30 fs-md-35 text-start fw-normal">
+                          {{ card.number }}
+                        </p>
+                        <div class="flex-fill w-1000">
+                          <p class="lh-1 flex-fill w-100 my-0 fs-md-15 text-center fw-bolder">
+                            {{ card.title }}
+                          </p>
+                        </div>
+                        <p class="w-20 flex-fill px-1 py-1 my-0"></p>
+                      </div>
+
+                      <div>
+                        <img [attr.alt]="card.title" [src]="card.image" style="max-width: 140px"
+                             class="mx-auto w-100 d-block mb-2 card-image"/>
+                        <p style="min-height: 55px" class="fs-md-13 fs-mb-16 lh-sm fw-light my-0 text-dark text-center">
+                          {{ card.body }}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </ng-container>
+            </div>
+
+            <!-- MOBILE -->
+            <div class="d-flex d-md-none px-2 py-2 rounded row align-items-stretch justify-content-around gap-3">
+              <ng-container *ngFor="let card of cards">
+                <div class="d-block d-md-none flex-fill mb-3 col-md-4 col-sm-7 col-12">
+                  <div
+                    class="px-3 py-3 h-100 d-flex align-items-center justify-content-start justify-content-md-between flex-column">
+                    <div class="w-100 d-flex align-items-start justify-content-between mb-3">
+                      <p style="color: #0a6077"
+                         class="lh-1 w-20 h-100 flex-fill my-0 fs-mb-30 fs-md-35 text-start fw-normal">
+                        {{ card.number }}
+                      </p>
+                      <div class="flex-fill w-60">
+                        <img [attr.alt]="card.title" [src]="card.image" style="max-width: 140px"
+                             class="mx-auto w-100 d-block card-image"/>
+                      </div>
+                      <p class="w-20 flex-fill px-1 py-1 my-0"></p>
+                    </div>
+
+                    <div>
+                      <p class="lh-1 flex-fill w-100 my-0 mb-2 fs-mb-20 fs-md-22 text-center fw-normal">
+                        {{ card.title }}
+                      </p>
+                      <p style="min-height: 80px" class="fs-md-16 fs-mb-16 lh-sm fw-light my-0 text-dark text-center">
+                        {{ card.body }}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </ng-container>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="s-spacing"></div>
+    <div class="s-spacing"></div>
+
+    <div class="content-container extended">
+      <div class="container-fluid w-100 px-4">
+        <div class="row px-0">
+          <p class="fs-md-26 fs-mb-24 lh-sm fw-bolder text-start h-mb">
+            Curated Collections
+          </p>
+        </div>
+        <div class="row px-0">
+          <!-- <div class="col-12 col-md-4 mb-3">
+            <a href="/new-release/74" style="background: #F3F3F3"
+              class="text-decoration-none d-block rounded-3 overflow-hidden">
+              <img src="https://cdn.platex.co.uk/pages/landing/74_PLATES_LG.png" class="d-block w-100" />
+              <p class="text-center p-2 mb-0 fs-md-16">"74" PLATES</p>
+            </a>
+          </div>
+          <div class="col-12 col-md-4 mb-3">
+            <a href="/new-release/24" style="background: #F3F3F3"
+              class="text-decoration-none d-block rounded-3 overflow-hidden">
+              <img src="https://cdn.platex.co.uk/pages/landing/24_PLATES_LG.png" class="d-block w-100" />
+              <p class="text-center p-2 mb-0 fs-md-16">"24" PLATES</p>
+            </a>
+          </div> -->
+
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
+            <a href="/new-release/75" style="background: #f3f3f3"
+               class="text-decoration-none d-block rounded-3 overflow-hidden curc-card">
+              <img src="{{
+                  'https://cdn.platex.co.uk/pages/landing/75_REG_LG.png'
+                    | noCache
+                }}" class="curated-img d-block w-100" alt="75 Plate Release"/>
+              <p class="text-center lh-sm p-2 mb-0 fs-md-16 fw-bolder">
+                75 Registrations
+              </p>
+              <p *ngIf="false" class="text-center pt-0 p-2 mb-0 fs-md-14 text-muted lh-sm">
+                The future “75” series private plates are eligible for vehicles
+                registered from 01/09/2025 but can also be held on a 10-year
+                V750 certificate. Despite DVLA’s screening for special plates to
+                hold for auction, with nearly eight million combinations, some
+                truly unique, high-value plates still slip through!
+              </p>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
+            <a href="/number-1" style="background: #f3f3f3"
+               class="text-decoration-none d-block rounded-3 overflow-hidden curc-card">
+              <img src="{{ 'https://cdn.platex.co.uk/pages/landing/NUMBER_1_LG.png' | noCache }}"
+                   class="curated-img d-block w-100" alt="Number 1 Searches"/>
+              <p class="lh-sm text-center p-2 mb-0 fs-md-16 fw-bolder">
+                NUMBER 1s
+              </p>
+              <p *ngIf="false" class="text-center pt-0 p-2 mb-0 fs-md-14 text-muted lh-sm">
+                Number 1 registrations pair the coveted “1” with up to three
+                initials, creating a refined private plate aesthetic. Timeless
+                and dateless, they offer elegance and exclusivity. For those who
+                value heritage over trend, they endure as symbols of rarity,
+                sophistication, and appeal.
+              </p>
+            </a>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
+            <a href="/under-200" style="background: #f3f3f3"
+               class="text-decoration-none d-block rounded-3 overflow-hidden curc-card">
+              <img src="{{
+                  'https://cdn.platex.co.uk/pages/landing/100_LG.png' | noCache
+                }}" class="curated-img d-block w-100" alt="Sub £200 Searches"/>
+              <p class="lh-sm text-center p-2 mb-0 fs-md-16 fw-bolder">
+                UNDER £200
+              </p>
+              <p *ngIf="false" class="text-center pt-0 p-2 mb-0 fs-md-14 text-muted lh-sm">
+                All the private number plates under £200 in one convenient
+                place. Choose from current, prefix, or suffix formats to
+                personalise your vehicle, or consider a cover plate to maintain
+                a timeless look. With built-in price comparison, you can be
+                confident you’re getting the best possible deal.
+              </p>
+            </a>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
+            <a href="/names" style="background: #f3f3f3"
+               class="text-decoration-none d-block rounded-3 overflow-hidden curc-card">
+              <img src="{{
+                  'https://cdn.platex.co.uk/pages/landing/NAMES_LG.png'
+                    | noCache
+                }}" class="curated-img d-block w-100" alt="Exclusive Name Search"/>
+              <p class="text-center lh-sm p-2 mb-0 fs-md-16 fw-bolder">
+                EXCLUSIVE NAMES PLATES
+              </p>
+              <p *ngIf="false" class="text-center pt-0 p-2 mb-0 fs-md-14 text-muted lh-sm">
+                After tens of thousands of searches, we present a curated
+                collection of 100% flawless private name plates from across the
+                market. Not just for UK names, this exclusive selection spans
+                28+ countries. If your ideal name plate isn’t available now,
+                simply click “notify” and we’ll alert you when it appears.
+              </p>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
+            <a href="/new-release/25" style="background: #f3f3f3"
+               class="text-decoration-none d-block rounded-3 overflow-hidden curc-card">
+              <img src="{{
+                  'https://cdn.platex.co.uk/pages/landing/25_REG_LG.png'
+                    | noCache
+                }}" class="curated-img d-block w-100" alt="25 Plate Release"/>
+              <p class="text-center lh-sm p-2 mb-0 fs-md-16 fw-bolder">
+                25 Registrations
+              </p>
+              <p *ngIf="false" class="text-center pt-0 p-2 mb-0 fs-md-14 text-muted lh-sm">
+                The new “25” series private plates are eligible for vehicles
+                registered from 01/03/2025 but can also be held on a 10-year
+                V750 certificate. Despite DVLA’s screening for special plates to
+                hold for auction, with nearly eight million combinations, some
+                truly unique, high-value plates still slip through!
+              </p>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4 mb-3">
+            <a href="/compare" style="background: #f3f3f3"
+               class="text-decoration-none d-block rounded-3 overflow-hidden curc-card">
+              <img src="{{
+                  'https://cdn.platex.co.uk/pages/landing/BYO_REG_LG.png'
+                    | noCache
+                }}" class="curated-img d-block w-100" alt="25 Plate Release"/>
+              <p class="text-center lh-sm p-2 mb-0 fs-md-16 fw-bolder">
+                Build Your Own
+              </p>
+              <p *ngIf="false" class="text-center pt-0 p-2 mb-0 fs-md-14 text-muted lh-sm"></p>
+            </a>
+          </div>
+
+          <!--          <div class="col-12 col-sm-6 col-lg-4 mb-3">-->
+          <!--            <div style="background: #f3f3f3"-->
+          <!--              class="text-decoration-none d-flex flex-column justify-content-between align-items-stretch rounded-3 overflow-hidden h-100 curc-card">-->
+          <!--              <div class="w-100 h-100 d-flex align-items-center justify-content-center"-->
+          <!--                style="min-height: 216px; background: #ffc72c">-->
+          <!--                <h3 class="my-0 fs-md-23 fs-mb-21 text-center fw-bolder">-->
+          <!--                  SEARCH ANYTHING.<br />FIND EVERYTING.-->
+          <!--                </h3>-->
+          <!--              </div>-->
+          <!--            </div>-->
+          <!--          </div>-->
+        </div>
+      </div>
+    </div>
+
+    <div class="s-spacing"></div>
+    <div class="s-spacing"></div>
+
+    <!-- FEATURED LISTING -->
+
+    <div style="background-color: #f8f8f8" *ngIf="false">
+      <div class="content-container extended py-3">
+        <div class="container-fluid w-100 px-4">
+          <div class="row px-0">
+            <p class="px-4 fs-md-26 fs-mb-24 lh-sm fw-bolder text-center h-mb">
+              {{ meFeatured.title }}
+            </p>
+          </div>
+          <div class="px-0 row">
+            <div class="mx-auto w-100">
+              <pla-featured-plates [flex]="false" [featureType]="meFeatured" [showTitle]="false" [priceFontSize]="16"
+                                   [maxCount]="20" [sortBy]="'price'" [plateClass]="'flat shaded'" [mobileTiny]="false"
+                                   [plateSize]="'nr-s'" [showIndex]="false"></pla-featured-plates>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background: #f8f8f8" *ngIf="true">
+      <pla-landing-market-watch></pla-landing-market-watch>
+    </div>
+
+    <div class="s-spacing"></div>
+    <div class="s-spacing"></div>
+
+    <div class="content-container extended py-3">
+      <div class="container-fluid w-100 px-4">
+        <p class="fs-md-26 fs-mb-24 lh-sm fw-bolder mb-3">Why Choose PlateX</p>
+
+        <p class="lh-sm fw-light fs-md-16 fs-mb-14 mb-4">
+          With access to thousands of listings sourced daily from across the market including many from
+          dealers listed on the DVLA’s approved reseller list, PlateX offers stands as the UK’s most
+          extensive resource for private number plates. Whether you’re browsing affordable personalised
+          options under £200, seeking dateless plates with timeless appeal, or comparing prices on rare,
+          high-value registrations, PlateX delivers a market-wide view that ensures you never miss an
+          opportunity.
+        </p>
+
+        <p class="fs-md-20 fs-mb-18 lh-sm fw-normal mb-2">Why PlateX?</p>
+        <p class="lh-sm fw-light fs-md-16 fs-mb-14 mb-4">
+          Unrivalled Market Coverage: Explore the largest collective inventory in the UK, including DVLA
+          unissued stock and dealer listings, all in one place.
+          Continuously Updated Data: Stay ahead of the curve with continuously updated inventories,
+          featuring the latest available private plates.
+          Sophisticated Search Tools: Narrow down your options using filters for initials, names, dateless
+          formats, budget ranges, or thematic selections—making the discovery process efficient and
+          intuitive.
+          Transparent Pricing Comparisons: Identify true market value at a glance. Track variations in
+          pricing, clarify what influences cost, and make informed decisions quickly.
+        </p>
+
+        <p class="fs-md-20 fs-mb-18 lh-sm fw-normal mb-2">
+          A Plate for Every Purpose
+        </p>
+        <p class="lh-sm fw-light fs-md-16 fs-mb-14 mb-4">
+          From simple, private plates that add a subtle personal
+          touch to your daily commute, to prestigious plates that serve as long-term investments or
+          eye-catching statements, PlateX brings together the full spectrum of private number plates. Our
+          platform’s breadth of choice and transparent information lets you confidently pinpoint the right
+          plate for any purpose or budget.
+        </p>
+
+        <p class="fs-md-20 fs-mb-18 lh-sm fw-normal mb-2">
+          Finding Value and Savings
+        </p>
+        <p class="lh-sm fw-light fs-md-16 fs-mb-14 mb-0">
+          Private plate prices can vary widely based on rarity,
+          heritage, demand, and uniqueness. By viewing multiple dealers’ offerings side-by-side, you can
+          instantly gauge the competitiveness of a given listing. Past users have saved anywhere from tens
+          to thousands of pounds by using PlateX to discover equivalent plates at more attractive rates,
+          confirming that a broader perspective often leads to better decisions.
+        </p>
+      </div>
+    </div>
+
+    <div class="s-spacing"></div>
+
+    <div *ngIf="false" class="position-relative d-block d-md-none">
+      <img src="https://cdn.platex.co.uk/pages/landing/LOCATE_GT3RS_BANNER_MB.png" class="d-block w-100"/>
+      <div class="position-absolute top-0 end-0 bottom-0 start-0">
+        <div class="h-100 px-4 py-4" style="background-color: rgba(0, 0, 0, 0.05)">
+          <div class="h-100 d-flex flex-column align-items-start justify-content-between w-100">
+            <div>
+              <p class="fs-md-26 fs-mb-24 lh-sm fw-bolder text-start mb-2 text-white">
+                Plate Locate
+              </p>
+              <p class="lh-sm fw-light fs-md-18 fs-mb-16 text-start text-white">
+                Spotted your dream plate or want to reunite Dad with his first
+                car registration? We have created the tools to help.
+              </p>
+            </div>
+
+            <!-- <div style="height: 350px;"></div> -->
+
+            <div class="pt-5 w-100">
+              <button class="white-border-button d-block w-100 rounded-3 fs-md-20 fs-mb-18 py-3 px-3 fw-normal">
+                Notify
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="false" class="content-container extended">
+      <div class="d-none d-md-block">
+        <div class="container-fluid w-100 py-0 px-0">
+          <div class="px-0 position-relative w-100">
+            <div
+              class="position-absolute start-0 top-0 bottom-0 d-flex flex-column justify-content-between align-items-start p-4"
+              style="
+                background-color: rgba(15, 15, 15, 0.56);
+                width: fit-content;
+                max-width: 400px;
+              ">
+              <div>
+                <p class="fs-md-26 fs-mb-20 text-start w-100 d-block text-white mb-4">
+                  Plate Locate
+                </p>
+                <p class="fs-md-16 fs-mb-16 fw-light mb-4 text-white">
+                  Whether you just saw your must have number plate drive by or
+                  Dad wants to be reunited with his first ever car registration
+                  we are here to help!
+                </p>
+              </div>
+              <div
+                class="mt-4 ms-auto me-0 d-flex align-items-stretch justify-content-between rounded-2 overflow-hidden w-100">
+                <button class="white-border-button d-block w-100 rounded-3 fs-md-20 fs-mb-18 py-3 px-3 fw-normal">
+                  Notify
+                </button>
+              </div>
+            </div>
+            <img src="https://cdn.platex.co.uk/pages/landing/LOCATE_GT3RS_BANNER.png" class="d-block w-100"/>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- <div class="s-spacing"></div> -->
+
+    <div *ngIf="false">
+      <div class="content-container extended">
+        <div class="w-100 px-0 py-4">
+          <div class="px-4">
+            <p class="fs-md-26 fs-mb-24 lh-sm fw-bolder text-start my-0 h-mb">
+              New Listings
+            </p>
+          </div>
+          <div style="background-color: #f1f4f2">
+            <pla-featured-listings></pla-featured-listings>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="s-spacing"></div>
+
+    <div class="content-container extended my-4 px-4">
+      <div class="container-fluid w-100 py-3 py-md-5 px-3 px-md-5 rounded-lg" style="background-color: #f4ebe7">
+        <div class="row">
+          <div class="col-12 col-md-6">
+            <div class="d-block d-md-none">
+              <p class="fs-md-26 fs-mb-24 lh-sm fw-bolder h-mb text-start">
+                Plate Viewer
+              </p>
+            </div>
+            <div class="d-block mb-md-0 mb-3">
+              <img alt="Plate Viewer Info" src="https://cdn.platex.co.uk/pages/landing/plate_viewer_banner.png"
+                   class="d-block w-100"/>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 d-flex flex-column align-items-start justify-content-center">
+            <div class="d-none d-md-block mb-3">
+              <p class="fs-md-26 fs-mb-20 text-center text-md-start w-100 d-block">
+                Try Our Plate Viewer
+              </p>
+            </div>
+            <div>
+              <p class="fs-md-16 fs-mb-16 fw-light mb-4" style="color: #2f2f2f">
+                Enter anything into our state of the art plate viewer to see it
+                in photorealistic quality on a range of incredible cars
+              </p>
+
+              <div class="mb-4">
+                <div>
+                  <div
+                    class="ms-0 me-auto d-flex align-items-stretch justify-content-between border border-1 rounded-2 overflow-hidden"
+                    style="
+                      border-color: #1b9b8a !important;
+                      background-color: #1b9b8a;
+                      width: fit-content;
+                    ">
+                    <div
+                      class="plate white plate-style-important d-flex align-items-stretch justify-content-center shadow-none"
+                      style="border-radius: 4px 0 0 4px">
+                      <input class="fs-md-24 fsm-mb-16 p-0" [(ngModel)]="plateViewerPlate"
+                             style="background: none; max-width: 180px" placeholder="ENTER REG"/>
+                    </div>
+                    <button style="background-color: #1b9b8a" (click)="OpenPlateViewerWithPlate()"
+                            class="fs-md-12 fs-mb-12 btn text-white d-flex align-items-center justify-content-center px-3 rounded-0 gap-1">
+                      <span class="text-white fs-md-18 fsm-mb-16 p-0">View</span>
+                      <mat-icon data-nosnippet class="">chevron_right</mat-icon>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="d-flex align-items-center justify-content-start gap-2 flex-wrap ms-0 me-auto"
+                   style="max-width: 400px">
+                <span (click)="OpenPlateViewerWithCar('cybertruck')"
+                      class="pointer border border-secondary rounded-3 text-secondary px-2 py-1 fs-md-18 fs-mb-16">CyberTruck</span>
+                <span (click)="OpenPlateViewerWithCar('laferrari')"
+                      class="pointer border border-secondary rounded-3 text-secondary px-2 py-1 fs-md-18 fs-mb-16">LaFerrari</span>
+                <span (click)="OpenPlateViewerWithCar('aventador')"
+                      class="pointer border border-secondary rounded-3 text-secondary px-2 py-1 fs-md-18 fs-mb-16">Aventador</span>
+                <span (click)="OpenPlateViewerWithCar('mini cooper s')"
+                      class="pointer border border-secondary rounded-3 text-secondary px-2 py-1 fs-md-18 fs-mb-16">Mini</span>
+                <span (click)="OpenPlateViewerWithCar('g wagon')"
+                      class="pointer border border-secondary rounded-3 text-secondary px-2 py-1 fs-md-18 fs-mb-16">G
+                  Wagon</span>
+                <span (click)="OpenPlateViewerWithCar('countach')"
+                      class="pointer border border-secondary rounded-3 text-secondary px-2 py-1 fs-md-18 fs-mb-16">Countach</span>
+                <span (click)="OpenPlateViewerWithCar('fiat 500')"
+                      class="pointer border border-secondary rounded-3 text-secondary px-2 py-1 fs-md-18 fs-mb-16">Fiat
+                  500</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- <div class="s-spacing"></div>
+    <div class="s-spacing"></div> -->
+
+    <div *ngIf="false" class="d-block d-md-none" style="background-color: #f1f4f2">
+      <div class="p-4">
+        <p class="fs-md-26 fs-mb-24 lh-sm fw-bolder h-mb text-start">
+          Value your plate
+        </p>
+        <div class="d-flex align-items-center justify-content-between gap-3">
+          <div class="w-100">
+            <p class="fs-md-16 fs-mb-16 fw-light mb-4 lh-sm" style="color: #2f2f2f">
+              Harness the power of the UK's largest registration database for an
+              evidence driven FREE and INSTANT valuation estimate!
+            </p>
+          </div>
+          <div class="flex-shrink-0" style="max-width: 135px">
+            <img src="https://cdn.platex.co.uk/pages/landing/value_plate.png" class="d-block w-100"/>
+          </div>
+        </div>
+
+        <!-- PLATE -->
+        <div class="d-flex align-items-center justify-content-between gap-4 mb-3">
+          <div>
+            <p class="text-nowrap text-dark fs-md-16 fs-mb-16 fw-light my-0 lh-sm">
+              Enter your Reg
+            </p>
+          </div>
+          <div class="input-container plate-background" style="max-width: 160px">
+            <input class="plate-font" type="text" spellcheck="false" autocomplete="false" placeholder="YOUR REG"/>
+          </div>
+        </div>
+
+        <button class="d-block bg-transparent w-100 rounded-3 platex-border-button fs-md-20 fs-mb-18 py-3 px-3 mt-3">
+          Value My Registration
+        </button>
+      </div>
+    </div>
+
+    <div class="s-spacing"></div>
+    <div class="s-spacing"></div>
+
+    <div *ngIf="false" class="d-none d-md-block my-4" style="background-color: #1e3238">
+      <div class="content-container extended px-0 px-md-4">
+        <div class="container-fluid py-0 px-0">
+          <div class="row mx-0">
+            <div class="order-1 order-md-0 col-12 col-md-6 px-0">
+              <div class="d-flex flex-column align-items-start justify-content-center px-4 px-md-5 py-3 py-md-5">
+                <div class="mb-3">
+                  <p class="fs-md-26 fs-mb-20 text-center text-md-start w-100 d-block text-white">
+                    Find out the value of your plate
+                  </p>
+                </div>
+                <div>
+                  <p class="fs-md-16 fs-mb-16 fw-light mb-4 text-white">
+                    Harness the power of the UK's largest registration database
+                    for an evidence driven FREE and INSTANT valuation estimate!
+                  </p>
+                </div>
+
+                <div>
+                  <div>
+                    <!-- PLATE -->
+                    <div class="d-flex align-items-center justify-content-between gap-4 mb-3">
+                      <div>
+                        <small class="text-nowrap text-white">Enter your Registration<br/>Number</small>
+                      </div>
+                      <div class="input-container plate-background" style="max-width: 160px">
+                        <input class="plate-font" type="text" spellcheck="false" autocomplete="false"
+                               placeholder="YOUR REG"/>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    class="mt-4 ms-0 me-auto d-flex align-items-stretch justify-content-between rounded-2 overflow-hidden">
+                    <button style="background-color: transparent"
+                            class="fs-md-12 fs-mb-12 btn d-flex align-items-center justify-content-start gap-1 p-0">
+                      <span style="color: #ffdd0c" class="fs-md-18 fsm-mb-16 p-0">Value Your Plate</span>
+                      <mat-icon data-nosnippet style="color: #ffdd0c" class="" data-nosnippet>chevron_right</mat-icon>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-0 order-md-1 col-12 col-md-6 px-0">
+              <div class="d-block mb-md-0 mb-3 h-100">
+                <img src="https://cdn.platex.co.uk/large/Sell-Countach.png" class="d-block w-100 h-100"
+                     style="object-fit: cover"/>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../plato-lambda"
+		},
+		{
+			"path": "../PlatexAPI"
+		},
+		{
+			"path": "../plato"
+		}
+	],
+	"settings": {
+		"typescript.tsdk": "node_modules\\typescript\\lib",
+		"liveServer.settings.multiRootWorkspaceName": "platex-UI",
+		"angular.enable-strict-mode-prompt": false
+	}
+}

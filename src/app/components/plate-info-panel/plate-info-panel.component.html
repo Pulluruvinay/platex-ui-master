@@ -1,0 +1,23 @@
+<ng-container>
+  <mat-expansion-panel
+    [expanded]="defaultOpen"
+    style="box-shadow: none"
+    [hideToggle]="!expand"
+    [disabled]="!expand"
+  >
+    <mat-expansion-panel-header *ngIf="showHeader">
+      <mat-panel-title>
+        <span class="title">
+          {{ title }}
+        </span>
+      </mat-panel-title>
+      <mat-panel-description> </mat-panel-description>
+    </mat-expansion-panel-header>
+    <div>
+      <mat-divider *ngIf="showHeader"></mat-divider>
+      <div class="info-detail">
+        <ng-content></ng-content>
+      </div>
+    </div>
+  </mat-expansion-panel>
+</ng-container>

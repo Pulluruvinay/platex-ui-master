@@ -1,0 +1,27 @@
+.ratio-square-except-lg {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-top: 100%;
+  overflow: hidden;
+}
+
+.ratio-square-except-lg > * {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+}
+
+/* Remove square aspect ratio on lg only */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .ratio-square-except-lg {
+    height: auto;
+    padding-top: 0;
+  }
+
+  .ratio-square-except-lg > * {
+    position: static;
+    width: auto;
+    height: auto;
+  }
+}

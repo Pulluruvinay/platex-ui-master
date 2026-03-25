@@ -1,0 +1,54 @@
+.banner {
+  position: relative;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  opacity: 0.9;
+}
+
+.row {
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 0.25;
+}
+
+.background-text {
+  font-size: 50px;
+  font-weight: bold;
+  color: black;
+  line-height: 60px;
+  margin: 5px 10px;
+  display: inline-block;
+}
+
+.background-text span {
+  font-size: 60px;
+  font-weight: bold;
+  color: #ffc72c;
+}
+
+.background .row:nth-child(even) {
+  margin-left: -100px;
+}
+
+.background .row:nth-child(even) .background-text {
+  color: slategray;
+}
+
+.banner-heading h1 {
+  color: black;
+}
+
+.section h2 {
+  font-size: 35px;
+}
+
+.section p {
+  font-size: 16px;
+}

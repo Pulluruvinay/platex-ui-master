@@ -1,0 +1,44 @@
+.modal-container {
+  min-width: 300px;
+
+  mat-form-field,
+  button.mat-button-base,
+  .details,
+  .response-errors {
+    width: 90%;
+    display: block;
+    margin: auto;
+  }
+
+  mat-form-field {
+    margin-bottom: 5px;
+  }
+
+  .details {
+    h1,
+    span {
+      text-align: center;
+      margin: 0;
+    }
+
+    margin-bottom: 10px;
+  }
+
+  .response-errors {
+    text-align: center;
+  }
+
+  .cancel-action {
+    margin: 5px auto;
+    text-decoration: underline;
+    text-align: center;
+    display: block;
+    cursor: pointer;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .modal-container {
+    min-width: 200px;
+  }
+}

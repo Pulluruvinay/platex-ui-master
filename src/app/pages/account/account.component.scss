@@ -1,0 +1,29 @@
+.header-container {
+  border-bottom: 1px solid #c2c2c2;
+  padding: 0 0 10px;
+
+  .page-selector {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: auto;
+    gap: 5px;
+    max-width: 750px;
+    width: 100%;
+    padding: 0 10px;
+
+    .selector {
+      flex: 1 1 0;
+
+      button {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.page-content {
+  max-width: 750px;
+  margin: auto;
+  display: block;
+}

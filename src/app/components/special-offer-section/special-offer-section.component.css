@@ -1,0 +1,50 @@
+.so-container {
+  /* background-color: #4e9cb1;
+  background: rgb(50, 123, 141);
+  background: linear-gradient(
+    200deg,
+    rgba(50, 123, 141, 1) 35%,
+    rgba(50, 123, 141, 1) 35%,
+    rgba(59, 139, 159, 1) 70%,
+    rgba(78, 156, 177, 1) 90%,
+    rgba(78, 156, 177, 1) 100%
+  ); */
+  background: linear-gradient(
+    170deg,
+    rgba(50, 123, 141, 1) 0%,
+    rgba(50, 123, 141, 1) 33%,
+    rgba(59, 139, 159, 1) 33%,
+    rgba(59, 139, 159, 1) 66%,
+    rgba(78, 156, 177, 1) 66%,
+    rgba(78, 156, 177, 1) 100%
+  );
+  color: white;
+  width: 100%;
+  min-width: 200px;
+  padding: 45px 10px;
+  /* border-radius: 6px; */
+  text-align: center;
+  box-sizing: border-box;
+  margin: auto;
+}
+
+.so-container h2,
+.so-container p {
+  margin: 0 auto;
+}
+
+.so-container h2 {
+  font-size: 25px;
+}
+
+.so-container p {
+  font-size: 18px;
+  line-height: 22px;
+}
+
+@media only screen and (max-width: 750px) {
+  .so-container {
+    width: 100%;
+    max-width: none;
+  }
+}

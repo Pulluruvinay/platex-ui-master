@@ -1,0 +1,83 @@
+.price-total {
+  display: flex;
+  justify-content: flex-end;
+
+  span {
+    font-weight: bold;
+    font-size: 20px;
+  }
+}
+
+.optional-extra {
+  margin: 20px auto 40px;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    span {
+      display: block;
+    }
+
+    .mat-checkbox {
+      color: white;
+      & ::ng-deep .mat-checkbox-inner-container {
+        margin: 6px 10px auto 0 !important;
+      }
+    }
+
+    .title {
+      font-size: 19px;
+      color: #327b8d;
+    }
+
+    .small {
+      font-size: 15px;
+      display: inline;
+      vertical-align: top;
+    }
+
+    .sub {
+      color: black;
+      font-weight: bold;
+      font-size: 12px;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 18px;
+    }
+  }
+
+  .content {
+    max-width: 500px;
+  }
+}
+
+.split {
+  height: 1px;
+  width: 100%;
+  background-color: #f2f2f2;
+  margin: 10px auto;
+}
+
+.split-container {
+  display: flex;
+  justify-content: space-between;
+
+  .user-details,
+  .order-summary {
+    flex: 1 1 auto;
+    margin: 0 10px;
+  }
+}
+
+@media only screen and (max-width: 950px) {
+  .split-container {
+    display: block;
+    .user-details {
+      margin-bottom: 50px;
+    }
+  }
+}

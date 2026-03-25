@@ -1,0 +1,69 @@
+.host-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.component-container {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  right: 0;
+  z-index: 10;
+
+  .bg-comp {
+    padding: 10px;
+    color: white;
+    text-align: center;
+    border-radius: 4px;
+    margin: auto;
+    margin-top: 100px;
+    width: fit-content;
+  }
+
+  .search-input-container {
+    transform: none !important;
+    margin-bottom: 0;
+  }
+
+  .search-area {
+    min-width: 300px;
+    min-height: 70px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &.inner {
+      padding: 0;
+    }
+
+    .header {
+      color: white;
+    }
+  }
+}
+
+@media only screen and (max-width: 750px) {
+  .component-container {
+    .title {
+      background: transparent;
+      background-color: transparent;
+
+      h1 {
+        text-align: center;
+        font-size: 25px;
+      }
+      span.sub {
+        text-align: center;
+        display: block;
+      }
+    }
+
+    .bg-comp {
+      background-color: transparent;
+      width: 100%;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+.search-area {
+  padding: 10px 0 30px;
+}
+
+.header-container {
+  padding: 20px 0 20px;
+}
+
+.header-text {
+  /* padding: 0 50px 0 20px; */
+  padding: 0 0 20px;
+}
+
+/* .check-box-option-container {
+  text-align: center;
+} */
+
+/* .checkbox {
+
+} */
+
+@media only screen and (max-width: 750px) {
+  .header-container {
+    padding-right: 50px;
+  }
+}

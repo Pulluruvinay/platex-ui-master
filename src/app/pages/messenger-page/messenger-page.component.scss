@@ -1,0 +1,45 @@
+.component-container {
+  max-height: calc(100vh - 54px); // page height - header
+  min-height: calc(100vh - 54px);
+  height: 100%;
+
+  display: flex;
+  overflow: hidden;
+
+  .messenger-list {
+    width: 20%;
+    min-width: 250px;
+    border-right: 1px solid #000;
+    height: 100%;
+  }
+
+  .messenger-client {
+    flex: 1 1 auto;
+    height: 100%;
+  }
+}
+
+@media only screen and (max-width: 750px) {
+  .component-container {
+    display: block;
+    border: none;
+
+    .messenger-list {
+      width: 100%;
+      display: none;
+
+      &.active {
+        display: block;
+      }
+    }
+
+    .messenger-client {
+      width: 100%;
+      display: none;
+
+      &.active {
+        display: block;
+      }
+    }
+  }
+}

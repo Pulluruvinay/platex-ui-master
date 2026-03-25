@@ -1,0 +1,484 @@
+.force-pf.inclusive-plate-font p.plate-font {
+  font-family: "UKRegExtended" !important;
+}
+
+@media only screen and (max-width: 768px) {
+  .sold-small {
+    font-size: 8px !important;
+    height: 18px;
+    display: block;
+  }
+}
+
+.inline-text {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.plate-container {
+  display: block;
+  margin: auto;
+}
+
+.plate-container p:not(.price-hover) {
+  text-align: center;
+  color: black;
+  font-size: 20px;
+}
+
+.sold-ribbon {
+  inset: 0 auto auto 0;
+  transform-origin: 100% 0;
+  transform: translate(-29.3%) rotate(-45deg);
+  box-shadow: 0 0 0 999px #dc3545;
+  clip-path: inset(0 -100%);
+}
+
+.plate {
+  // width: 100%;
+  // max-width: 100%;
+  border-radius: 5px;
+  padding: 3px;
+  margin: 10px auto;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  box-sizing: border-box;
+
+  //background: #ffc72c;
+  //background-color: #f9cd27;
+
+  background: #fedd31;
+  background-color: #fedd31;
+  &:not(.shaded) {
+    background-image: linear-gradient(
+      to bottom right,
+      rgba(255, 255, 255, 0.03125) 0,
+      rgba(255, 255, 255, 0.03125) 50%,
+      rgba(255, 255, 255, 0.031) 51%,
+      rgba(255, 255, 255, 0) 100%
+    );
+  }
+
+  &.shaded {
+    background-image: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.55) 0,
+      rgba(255, 255, 255, 0) 75%,
+      rgba(255, 255, 255, 0) 100%
+    ) !important;
+  }
+
+  &:not(.no-shadow) {
+    box-shadow: inset 1px 1px 1px 1px rgb(255 255 255 / 25%),
+      inset 0 1px rgb(255 255 255 / 50%),
+      inset 0 -0.25em 1em -0.4em rgb(0 0 0 / 25%),
+      inset 0 0.5em 0.5em -0.4em rgb(255 255 255 / 50%),
+      0 0 0 1px rgb(0 0 0 / 10%), 0 0.05em 0.192em rgb(0 0 0 / 50%);
+  }
+}
+
+.plate.new-fade {
+  background-image: linear-gradient(
+    to bottom,
+    rgb(255 255 255 / 50%) 0,
+    rgb(255 255 255 / 20%) 50%,
+    rgb(255 255 255 / 0%) 51%,
+    rgb(255 255 255 / 0%) 100%
+  );
+}
+
+.blank .plate {
+  background: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+.plate.flat {
+  box-shadow: none !important;
+}
+
+.plate p:not(.price-hover) {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: "UKReg" !important;
+  border-collapse: collapse;
+  border-radius: 5px;
+  color: black;
+
+  font-size: 40px;
+  line-height: 100%;
+
+  margin: 0;
+  overflow: hidden;
+  text-overflow: clip;
+  white-space: nowrap;
+  text-shadow: -0.3px -0.3px rgb(255 255 255 / 50%);
+  border: 0.5px solid transparent;
+}
+
+.plate.fixed p:not(.price-hover) {
+  font-family: "UKRegExtended" !important;
+  font-size: 27px;
+  line-height: 38px;
+  height: 42px;
+}
+
+@media only screen and (max-width: 768px) {
+  .mobile-small.plate-container:has(.plate.fixed) {
+    width: 143px !important;
+  }
+  .plate.fixed p:not(.price-hover) {
+    font-size: 25px !important;
+    line-height: 29px !important;
+    height: 34px !important;
+  }
+}
+
+.plate.border-black p {
+  border: 0.5px solid black;
+}
+
+.plate.border-red p {
+  border: 0.5px solid red;
+}
+
+.plate.border-blue p {
+  border: 0.5px solid blue;
+}
+
+.plate.white,
+.plate.on-price-hover:hover {
+  background-color: white;
+}
+
+.price-hover {
+  display: none;
+  border-collapse: collapse;
+  border-radius: 5px;
+  color: black;
+  font-size: 27px;
+  line-height: 38px;
+  height: 42px;
+  border: 0.5px solid transparent;
+}
+.plate-text {
+  display: block;
+}
+.plate.on-price-hover:hover {
+  .price-hover {
+    display: block;
+  }
+  .plate-text {
+    display: none;
+  }
+}
+
+@media only screen and (max-width: 650px) {
+  p.plate-font.price-hover {
+    font-size: 18px !important;
+    line-height: 28px;
+    height: 28px;
+  }
+}
+
+// PLATE SIZE CONTAINERS
+.plate-container {
+  width: 180px;
+}
+.small.plate-container {
+  width: 150px;
+  font-size: 32px;
+
+  .plate p {
+    font-size: 32px;
+  }
+}
+.smaller.plate-container {
+  width: 132px;
+  font-size: 28px;
+
+  .plate {
+    padding: 5px 3px;
+  }
+  .plate p {
+    font-size: 28px;
+  }
+}
+.featured.plate-container {
+  width: 115px;
+  font-size: 22px;
+
+  .plate {
+    padding: 5px 3px;
+  }
+  .plate p {
+    font-size: 22px;
+  }
+}
+.x-small.plate-container {
+  width: 100px;
+  font-size: 19px;
+
+  .plate {
+    border-radius: 3px;
+  }
+
+  .plate p {
+    font-size: 19px;
+  }
+}
+.x-large.plate-container {
+  width: 310px;
+  font-size: 70px;
+
+  .plate p {
+    font-size: 70px;
+    line-height: 90%;
+  }
+}
+.plate.font-4d p {
+  text-shadow: 0 1px 1px #727272, 0 2px 1px #867d7d, 0 3px 1px #000,
+    0 4px 1px #000, 0 5px 1px, 0 6px 1px #000;
+}
+
+.plate.size-standard,
+.plate {
+  width: 100%;
+  &[class*="flag-"] {
+    width: calc(100% + 25px);
+  }
+}
+
+.plate:not(.white).size-oblong-square {
+  width: 60%;
+  &[class*="flag-"] {
+    width: calc(60% + 30px);
+  }
+
+  p {
+    white-space: normal;
+  }
+}
+
+.plate.size-oblong-pair {
+  width: 100%;
+  &[class*="flag-"] {
+    width: calc(100% + 25px);
+  }
+}
+
+.plate.size-square-pair {
+  width: 60%;
+  &[class*="flag-"] {
+    width: calc(60% + 30px);
+  }
+
+  p {
+    white-space: normal;
+  }
+}
+
+.plate.white.size-motorbike {
+  display: none !important;
+}
+
+.plate:not(.white).size-motorbike {
+  width: 60%;
+  &[class*="flag-"] {
+    width: calc(60% + 30px);
+  }
+
+  p {
+    white-space: normal;
+  }
+}
+
+.plate.white.size-special-size {
+  display: none !important;
+}
+
+.plate:not(.white).size-special-size {
+  padding: 2px 5px;
+  border-radius: 2px 2px 20px 20px;
+
+  width: 100%;
+  &[class*="flag-"] {
+    width: 100%;
+  }
+
+  p {
+    border-radius: 2px 2px 20px 20px;
+  }
+}
+
+.plate:not(.size-special-size)[class*="flag-"] {
+  display: flex;
+  align-items: stretch;
+
+  &::before {
+    content: "";
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: block;
+    min-width: 30px;
+    max-width: 30px;
+    flex: 1 1 auto;
+    margin-right: 3px;
+  }
+}
+
+.plate:not(.size-special-size).flag-gb {
+  &::before {
+    background-image: url("/assets/customiser/GB-FLAG.png");
+  }
+}
+
+.plate:not(.size-special-size).flag-eng {
+  &::before {
+    background-image: url("/assets/customiser/ENG-FLAG.png");
+  }
+}
+
+.plate:not(.size-special-size).flag-sco {
+  &::before {
+    background-image: url("/assets/customiser/SCO-FLAG.png");
+  }
+}
+
+.plate:not(.size-special-size).flag-cymru {
+  &::before {
+    background-image: url("/assets/customiser/CYMRU-FLAG.png");
+  }
+}
+
+.plate:not(.size-special-size).flag-uk {
+  &::before {
+    background-image: url("/assets/customiser/UK-FLAG.png");
+  }
+}
+
+.plate:not(.size-special-size).flag-electric {
+  &::before {
+    background-image: url("/assets/customiser/ELECTRIC-FLAG.png");
+  }
+}
+
+.nr-s.plate-container {
+  width: 140px !important;
+  font-size: 28px !important;
+
+  .plate p {
+    font-size: 28px;
+    padding: 6px 0;
+  }
+
+  p.plate-price {
+    font-size: 24px;
+    margin-bottom: 5px;
+  }
+}
+
+.ns-s.plate-container {
+  width: 120px !important;
+  font-size: 25px !important;
+
+  .plate p {
+    font-size: 25px;
+  }
+
+  p.plate-price {
+    font-size: 22px;
+    margin-bottom: 5px;
+  }
+}
+
+@media only screen and (max-width: 650px) {
+  .mobile-small.plate-container {
+    width: 120px;
+    font-size: 26px;
+
+    .plate p {
+      font-size: 26px;
+    }
+  }
+
+  .mobile-small.mobile-tiny.plate-container {
+    width: 106px;
+    font-size: 19px;
+
+    .plate p {
+      font-size: 19px;
+    }
+
+    p.plate-price {
+      font-size: 17px;
+      margin-bottom: 5px;
+    }
+  }
+
+  .nr-s.plate-container {
+    width: 139px !important;
+    font-size: 25px !important;
+
+    .plate p {
+      font-size: 25px;
+      padding: 2px 0;
+    }
+
+    p.plate-price {
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+  }
+
+  .ns-s.plate-container {
+    width: 94px !important;
+    font-size: 19px !important;
+
+    .plate p {
+      padding: 4px 0px;
+      font-size: 19px;
+    }
+
+    p.plate-price {
+      font-size: 17px;
+      margin-bottom: 5px;
+    }
+  }
+
+  // CHECK WHAT THIS DOES
+  .small.plate-container {
+    font-size: 32px;
+    p {
+      font-size: 32px;
+    }
+  }
+
+  // .x-large.plate-container {
+  //   width: 200px;
+
+  //   .plate p {
+  //     font-size: 42px;
+  //   }
+  // }
+
+  .plate:not(.size-special-size)[class*="flag-"] {
+    &::before {
+      margin-right: 0px;
+    }
+  }
+}
+
+@media only screen and (max-width: 300px) {
+  .plate {
+    width: 105px !important;
+    font-size: 22px !important;
+
+    p {
+      font-size: 22px !important;
+    }
+  }
+}

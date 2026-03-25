@@ -1,0 +1,109 @@
+.header {
+  h1 {
+    text-align: center;
+    margin: 20px auto 10px;
+    font-weight: 700;
+    font-size: 30px;
+  }
+}
+
+.grid-options-container {
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+
+  .grid-option {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+
+    h1 {
+      text-align: center;
+      margin: 10px auto 10px;
+      font-weight: 600;
+      font-size: 25px;
+    }
+
+    .raw-message-container {
+      flex: 1 1 auto;
+      min-height: 100px;
+      box-sizing: border-box;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      p {
+        text-align: center;
+        margin: 0 auto;
+      }
+    }
+
+    .section-end-button {
+      width: 100%;
+      max-width: 200px;
+      margin: 10px auto 0;
+      display: block;
+    }
+  }
+}
+
+.list-container {
+  padding: 10px 0;
+  box-sizing: border-box;
+
+  .list-item {
+    display: flex;
+    box-sizing: border-box;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    min-height: 75px;
+    cursor: pointer;
+
+    &:hover {
+      transition-duration: 0.2s;
+      background-color: #f2f2f2;
+    }
+
+    h2 {
+      margin: 0;
+    }
+
+    .list-action-button {
+      padding: 5px;
+    }
+
+    .listing-type {
+      span {
+        display: block;
+        margin: auto;
+        text-align: center;
+        max-width: 100px;
+        word-wrap: break-word;
+      }
+    }
+  }
+
+  .list-item:not(:last-child) {
+    border-bottom: 1px solid #f2f2f2;
+  }
+}
+
+/* MOBILE */
+
+@media only screen and (max-width: 850px) {
+  .header {
+    h1 {
+      margin: 20px auto;
+      width: 90%;
+    }
+  }
+
+  .grid-options-container {
+    display: block;
+
+    .grid-option {
+    }
+  }
+}

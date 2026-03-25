@@ -1,0 +1,19 @@
+p {
+  margin: 3px 0 3px;
+  font-size: 17px;
+}
+
+ul {
+  margin: 0;
+  margin-left: 10px;
+  padding: 0;
+}
+
+ul li {
+  list-style-type: none;
+}
+
+ul li span,
+p span {
+  font-weight: bold;
+}

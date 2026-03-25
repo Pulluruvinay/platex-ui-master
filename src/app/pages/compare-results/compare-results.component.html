@@ -1,0 +1,70 @@
+<div class="page">
+  <div class="page-description-container"></div>
+
+  <div class="content-container">
+    <div class="center-content-container">
+      <!-- HEADER -->
+      <div class="pla_card mobile spacing no-top padding">
+        <!-- TITLE -->
+        <div class="header-container">
+          <h1 style="font-size: 24px">Compare</h1>
+          <p
+            style="max-width: 530px; font-size: 20px; line-height: 25px"
+            class="header-text"
+          >
+            PlateX searches for prices from 35 suppliers so you can be sure to
+            find the best deal on your chosen registration!
+          </p>
+        </div>
+
+        <!-- FILTERS -->
+        <div>
+          <div class="check-box-option-container">
+            <mat-checkbox
+              [(ngModel)]="includeTransfer"
+              (change)="createResultsList()"
+              >Include transfer service</mat-checkbox
+            >
+          </div>
+          <div class="check-box-option-container">
+            <mat-checkbox
+              [(ngModel)]="includePhysical"
+              (change)="createResultsList()"
+              >Include physical plate</mat-checkbox
+            >
+          </div>
+        </div>
+
+        <!-- SEARCH INPUT -->
+        <div class="search-area">
+          <pla-option-search
+            [endpoint]="'compare'"
+            [optionsEnabled]="false"
+            [showHeaderText]="false"
+            [searchCriteria]="registration"
+          ></pla-option-search>
+        </div>
+      </div>
+
+      <!-- RESULTS -->
+      <div *ngIf="registrationEntered; else noSearch">
+        <div class="pla_card mobile spacing">
+          <pla-compare-result-table
+            [updateResults]="updateResults"
+            [plate]="registration"
+            [showPlate]="true"
+          ></pla-compare-result-table>
+        </div>
+      </div>
+
+      <!-- NO RESULTS -->
+      <ng-template #noSearch>
+        <div class="pla_card mobile spacing">
+          <div class="section">
+            <h1 style="text-align: center">No Registration Provided.</h1>
+          </div>
+        </div>
+      </ng-template>
+    </div>
+  </div>
+</div>

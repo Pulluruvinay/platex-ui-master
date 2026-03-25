@@ -1,0 +1,117 @@
+.form-group {
+  --chip-colour: #327b8d;
+  --selected-chip-colour: #327b8d;
+  --chip-text-colour: #fff;
+  --selected-chip-text-colour: #000;
+  --pill-radius: 25px;
+
+  width: 100%;
+  position: relative;
+  &._3_items {
+    max-width: 500px;
+  }
+  &._2_items {
+    max-width: 300px;
+  }
+  margin: auto;
+
+  .switch-toggle {
+    width: 100%;
+    position: inherit;
+    border-radius: var(--pill-radius);
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    * {
+      outline: none !important;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      -khtml-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+    *:focus {
+      outline: none !important;
+    }
+
+    input {
+      display: none;
+    }
+
+    label {
+      flex: 1 1 0;
+      text-align: center;
+      border-radius: var(--pill-radius);
+      padding: 8px 3px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+
+      font-size: 15px;
+      letter-spacing: 0.5px !important;
+      background-color: transparent;
+      font-weight: 500;
+    }
+
+    input:not(:checked) + label {
+      color: var(--chip-text-colour);
+    }
+
+    input:checked + label {
+      color: var(--selected-chip-text-colour);
+    }
+  }
+
+  .switch-toggle-pip {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: var(--chip-colour);
+    border-radius: var(--pill-radius);
+    overflow: hidden;
+
+    .toggle_option_slider {
+      transition-duration: 0.25s;
+      flex: 1 1 0;
+      border-radius: var(--pill-radius);
+
+      &.selected,
+      &.hidden {
+        transition-duration: 0.25s;
+        flex: 0;
+      }
+    }
+
+    .toggle_option_slider_pip {
+      border-radius: var(--pill-radius);
+      padding: 10px 5px;
+      flex: 1 1 0;
+      background-color: var(--selected-chip-colour);
+    }
+  }
+}
+
+@media only screen and (max-width: 750px) {
+  .switch-toggle-pip,
+  .switch-toggle {
+    max-width: 325px;
+    margin: auto;
+  }
+
+  .form-group {
+    .switch-toggle {
+      label {
+        font-size: 13px;
+      }
+    }
+  }
+}

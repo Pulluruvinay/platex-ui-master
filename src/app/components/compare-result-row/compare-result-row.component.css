@@ -1,0 +1,227 @@
+.loading-spinner {
+  margin: auto;
+}
+.loading-container {
+  text-align: center;
+}
+
+.resultSite {
+  display: block;
+  text-align: center;
+  margin: 5px 0;
+}
+
+.compare-result-row-container {
+  border-bottom: 1px solid #707070;
+}
+
+.compare-result-row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 18px;
+  overflow: hidden;
+  padding: 25px 15px;
+}
+
+.title-accent {
+  color: #327b8d;
+}
+
+.flex-even {
+  flex-basis: 33%;
+}
+
+.site-details,
+.site-details a {
+  color: black;
+  text-align: left;
+}
+
+.price-details {
+  text-align: center;
+}
+
+.finance-details {
+  text-align: right;
+}
+
+.compare-result-row p {
+  margin: 0;
+}
+
+.compare-result-row.NOTFOUND {
+  opacity: 0.3;
+}
+
+/* .compare-result-row:hover {
+  background-color: lightgray;
+} */
+
+.result-action a mat-icon {
+  vertical-align: middle;
+  align-self: center;
+  font-size: 30px;
+  color: black;
+  width: auto;
+  height: auto;
+  margin: 0 10px;
+}
+
+.table-container {
+  width: 80%;
+  margin: auto;
+}
+
+.resultSite img {
+  width: 100%;
+  display: block;
+}
+
+.trust-pilot-details {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.trust-pilot-details svg {
+  width: 20px;
+  height: auto;
+  margin-right: 5px;
+}
+
+.trust-pilot-details:hover {
+  cursor: pointer;
+}
+
+/* REVAMP */
+
+.trust-pilot-details .image-container span {
+  font-size: 14px;
+  color: #2b2b2b;
+  margin: 5px auto 0;
+  display: block;
+  text-decoration: underline;
+}
+
+.trust-pilot-details .image-container img {
+  width: 80%;
+  display: block;
+  margin: auto;
+}
+
+.result-cell {
+  /* width: 150px; */
+  width: 115px;
+  padding: 5px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.dealer-result-cell {
+  width: 200px;
+}
+
+.large-result-cell {
+  flex: 1 1 auto;
+  padding: 0 10px;
+}
+
+.result-cell mat-icon {
+  margin: 5px auto;
+  font-size: 30px;
+}
+
+.cell-detail {
+  display: flex;
+  align-items: center;
+  margin: 5px auto;
+}
+
+.cell-detail p {
+  font-size: 15px;
+}
+
+.price-cell {
+  width: 150px;
+}
+
+.price-cell p {
+  font-size: 18px;
+}
+
+.price-button {
+  width: 100%;
+}
+
+button p {
+  overflow: hidden;
+}
+
+.inactive {
+  opacity: 0.1;
+}
+
+.compare-site-name-text {
+  font-weight: bold;
+}
+
+@media only screen and (max-width: 750px) {
+  .compare-result-row {
+    flex-wrap: wrap;
+  }
+
+  .table-container {
+    width: 100%;
+  }
+
+  .trust-pilot-details svg {
+    width: 13px;
+  }
+
+  .trust-pilot-details p {
+    font-size: 13px;
+  }
+
+  .result-table-header-container .table-header,
+  .result-cell {
+    /* width: 70px; */
+    overflow: hidden;
+    margin: auto;
+  }
+
+  .resultSite img {
+    width: 80%;
+    margin: auto;
+  }
+
+  .site-details {
+    flex: 1 1 auto;
+  }
+
+  .cell-detail mat-icon {
+    font-size: 22px;
+  }
+
+  .result-cell p {
+    font-size: 15px;
+    word-break: break-all;
+  }
+
+  .price-cell {
+    width: 100%;
+  }
+
+  .price-cell p {
+    font-size: 15px;
+  }
+
+  .result-table-header-container .table-header h3 {
+    font-size: 18px;
+  }
+
+  .dealer-result-cell {
+    width: 115px;
+  }
+}

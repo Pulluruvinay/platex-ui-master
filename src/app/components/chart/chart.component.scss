@@ -1,0 +1,11 @@
+:host {
+  display: block;
+  height: 100%;
+}
+
+@media only screen and (max-width: 768px) {
+  canvas.with-height {
+    max-height: 250px !important;
+    min-height: 250px !important;
+  }
+}

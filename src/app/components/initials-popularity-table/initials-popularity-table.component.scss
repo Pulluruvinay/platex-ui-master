@@ -1,0 +1,34 @@
+table.table td,
+table.table th {
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  vertical-align: middle;
+  padding: 0.5rem 3px !important;
+  word-wrap: break-word;
+}
+
+.nr-info {
+  max-width: 360px;
+}
+
+@media only screen and (max-width: 768px) {
+  .nr-info {
+    max-width: 800px;
+    top: 0 !important;
+    bottom: 0 !important;
+    position: relative !important;
+  }
+}
+
+.sort-asc {
+  color: #06a1c9;
+}
+
+.sort-desc {
+  color: #06a1c9;
+}
+
+.sort-none {
+  color: #2f2f2f;
+}

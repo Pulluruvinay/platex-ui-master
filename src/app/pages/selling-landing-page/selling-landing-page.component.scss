@@ -1,0 +1,146 @@
+.center-content-container {
+  position: relative;
+}
+
+/* DESKTOP */
+
+.page-title-container {
+  margin: 20px auto;
+  .page-title {
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+  }
+}
+
+.plan-options-container {
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+
+  margin: auto;
+
+  .plan-option {
+    width: 100%;
+    margin: 10px;
+    // background: #f5f5f5;
+    border-radius: 3px;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    text-align: center;
+
+    /* TITLE */
+    .plan-title {
+      h2 {
+        text-align: center;
+        font-weight: 700;
+        font-size: 30px;
+      }
+    }
+
+    /* PRICES */
+    .plan-price-container {
+      text-align: center;
+      .plan-price-point {
+        font-weight: 600;
+        font-size: 20px;
+
+        .price-value {
+          color: #327b8d;
+          margin-right: 4px;
+        }
+        .price-description {
+          color: black;
+        }
+      }
+    }
+
+    /* CTA BUTTON */
+    .plan-cta-container {
+      text-align: center;
+      button {
+        margin: 10px auto;
+        width: 50%;
+        max-width: 200px;
+      }
+    }
+
+    /* DESCRIPTION POINTS */
+    .plan-description-container {
+      margin: 10px auto;
+      .plan-description-point {
+        text-align: left;
+        .description-header {
+          font-weight: 700;
+          margin-right: 3px;
+        }
+        .description-text {
+          font-weight: 500;
+        }
+      }
+    }
+  }
+}
+
+.plan-price-breakdown-container {
+  .plan-price-breakdown {
+    margin: 10px;
+    background: #f5f5f5;
+    border-radius: 4px;
+    padding: 20px 40px;
+    box-sizing: border-box;
+
+    /* TITLE */
+    .title {
+      h3 {
+        text-align: center;
+        font-weight: 600;
+        font-size: 20px;
+      }
+    }
+
+    /* BREAKDOWNS */
+    .breakdown-container {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+
+      .breakdown {
+        font-weight: 400;
+        width: 50%;
+        max-width: 250px;
+        text-align: center;
+
+        .saving {
+          margin-left: 4px;
+          font-weight: 700;
+        }
+      }
+    }
+  }
+}
+
+/* MOBILE */
+
+@media only screen and (max-width: 850px) {
+  .page-title-container {
+    margin: 20px auto;
+    width: 90%;
+  }
+
+  .plan-options-container {
+    display: block;
+
+    .plan-option {
+      width: 90%;
+      margin: 10px auto;
+    }
+  }
+
+  .plan-price-breakdown-container {
+    .plan-price-breakdown {
+      width: 90%;
+      margin: 10px auto;
+    }
+  }
+}

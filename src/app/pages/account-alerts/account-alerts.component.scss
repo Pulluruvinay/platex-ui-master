@@ -1,0 +1,42 @@
+h2 {
+  margin: 0;
+}
+
+.component-container {
+  padding: 5px;
+}
+
+.add-select-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+@media only screen and (max-width: 650px) {
+  .mat-form-field {
+    margin: auto;
+    display: block;
+    width: 100%;
+  }
+}
+
+.alert-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 0;
+}
+
+::ng-deep {
+  .mat-primary .mat-pseudo-checkbox-checked,
+  .mat-checkbox.mat-checkbox-checked
+    .mat-checkbox-inner-container
+    .mat-checkbox-background {
+    background-color: #327b8d !important;
+  }
+
+  .mat-primary .mat-option.mat-selected:not(.mat-option-disabled) {
+    color: #327b8d !important;
+  }
+}

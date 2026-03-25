@@ -1,0 +1,94 @@
+<div class="dialog-container">
+  <div>
+    <h2 class="mb-0 display-2">
+      Have a question? Want to share feedback? Seen an error?
+    </h2>
+    <span class="mb-3 d-block text-muted">Let us know here!</span>
+    <div *ngIf="!submitted; else success">
+      <form
+        *ngIf="!loading; else loadingSpinner"
+        class="form-container"
+        [formGroup]="feedbackForm"
+        class="w-100"
+      >
+        <mat-form-field
+          appearance="outline"
+          class="w-100 d-block mb-3"
+          *ngIf="!fetching"
+        >
+          <input
+            matInput
+            required
+            formControlName="email"
+            placeholder="Email"
+            name="email"
+            type="email"
+          />
+          <mat-error
+            *ngIf="
+              feedbackForm.controls.email.hasError('email') &&
+              !feedbackForm.controls.email.hasError('required')
+            "
+          >
+            Please enter a valid email address
+          </mat-error>
+          <mat-error *ngIf="feedbackForm.controls.email.hasError('required')">
+            Email is <strong>required</strong>
+          </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="w-100 d-block mb-2">
+          <textarea
+            matInput
+            required
+            formControlName="summary"
+            placeholder="Feedback"
+            name="summary"
+          ></textarea>
+          <mat-error *ngIf="feedbackForm.controls.summary.hasError('required')">
+            Feedback is <strong>required</strong>
+          </mat-error>
+        </mat-form-field>
+
+        <button
+          mat-flat-button
+          class="turquoise-button w-100"
+          (click)="submit()"
+        >
+          Submit
+        </button>
+
+        <button
+          mat-stroked-button
+          class="w-100 mt-1"
+          [color]="'warn'"
+          mat-dialog-close
+        >
+          Cancel
+        </button>
+
+        <p *ngIf="error">{{ error }}</p>
+      </form>
+    </div>
+    <ng-template #success>
+      <div class="text-center border-top pt-3">
+        <h2 class="mb-0">Thank you!</h2>
+        <p>We appreciate your feedback</p>
+      </div>
+    </ng-template>
+  </div>
+</div>
+
+<ng-template #loadingSpinner>
+  <div class="full spinner-loader">
+    <div>
+      <mat-progress-spinner
+        class="spinner cyan"
+        mode="indeterminate"
+        [color]="'#327b8d'"
+        [diameter]="60"
+      ></mat-progress-spinner>
+    </div>
+    <span>Sending Feedback...</span>
+  </div>
+</ng-template>

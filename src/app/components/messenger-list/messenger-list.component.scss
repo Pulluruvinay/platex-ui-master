@@ -1,0 +1,68 @@
+.component-container {
+  overflow-y: auto;
+  overflow-x: hidden;
+  .conversation-row {
+    padding: 5px 10px;
+    box-sizing: border-box;
+    border-bottom: 1px solid #c2c2c2;
+
+    &:hover,
+    &.selected {
+      background-color: #327b8d77;
+      cursor: pointer;
+    }
+
+    .status-dot {
+      width: 12px;
+      height: 12px;
+      border: 1px solid #4a8d32;
+      border-radius: 50%;
+      background-color: transparent;
+
+      &.unread {
+        border: 1px solid #327b8d;
+        background-color: #327b8d;
+      }
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    h2,
+    p {
+      margin: 0;
+      line-height: calc(100% + 7px);
+    }
+
+    .title {
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .preview,
+    .timestamp {
+      font-weight: lighter;
+      font-size: 13px;
+
+      .starter {
+        margin-right: 2px;
+      }
+    }
+
+    .preview {
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .timestamp {
+      font-size: 10px;
+    }
+  }
+}

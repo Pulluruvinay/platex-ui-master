@@ -1,0 +1,18 @@
+code-input {
+  --item-spacing: 10px;
+  --item-height: 3em;
+  --item-border: 1px solid #ffffff00;
+  --item-border-bottom: 1px solid #ffffff00;
+
+  --item-border-has-value: 2px solid #000000;
+  --item-border-bottom-has-value: 2px solid #000000;
+
+  --item-border-focused: 2px solid #000000;
+  --item-border-bottom-focused: 2px solid #000000;
+
+  --item-shadow-focused: none;
+  --item-border-radius: 3px;
+  --item-font-family: UKRegExtended !important;
+}
+
+//box-shadow: inset 4px 4px 4px rgb(0 0 0 / 8%)

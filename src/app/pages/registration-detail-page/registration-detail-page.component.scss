@@ -1,0 +1,277 @@
+.page-desktop-only {
+  display: block;
+}
+
+.page-mobile-only {
+  display: none;
+}
+
+@media only screen and (max-width: 1050px) {
+  .page-desktop-only {
+    display: none;
+  }
+
+  .page-mobile-only {
+    display: block;
+  }
+
+  #plate_details {
+    min-width: 0px !important;
+    max-width: 100% !important;
+    width: auto !important;
+  }
+}
+
+.horizontal-section {
+  display: flex;
+  justify-content: space-between;
+}
+
+#plate_viewer_image {
+  // height: 100vh;
+  // min-height: 300px;
+  // max-height: 450px;
+
+  margin-right: 0;
+  margin-bottom: 0px !important;
+}
+
+#plate_viewer_selector {
+  display: block;
+  padding: 5px 20px 0;
+  select {
+    display: block;
+    margin: auto;
+    max-width: 300px;
+    min-width: 250px;
+    width: 100%;
+  }
+}
+
+#plate_details {
+  margin-left: 15px;
+  min-width: 300px;
+  max-width: 350px;
+  // min-height: 250px;
+  width: fit-content;
+  box-sizing: border-box;
+  height: fit-content;
+
+  .detail-content-container {
+    h3 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+    }
+  }
+}
+
+#not_av_details {
+  p {
+    font-size: 15px;
+    margin: 0;
+  }
+
+  .vehicle-icon {
+    font-size: 30px;
+  }
+}
+
+.search_all_link {
+  display: block;
+  text-align: center;
+  text-decoration: underline;
+  color: #327b8d;
+  margin-top: 5px;
+  font-size: 15px;
+
+  &:hover {
+    font-style: italic;
+  }
+}
+
+#registration-history {
+  &.open {
+    padding-top: 5px;
+  }
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+
+  .chart-container {
+    max-height: 200px;
+    height: 100vh;
+  }
+}
+
+#title-container {
+  &.inline {
+    display: none;
+  }
+
+  &.box-container {
+    display: block;
+  }
+
+  padding: 0 20px 5px;
+
+  .pricing {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 300;
+    color: black;
+    margin-bottom: 0;
+
+    span {
+      font-weight: 600;
+      font-size: 20px;
+    }
+  }
+}
+
+.slider-container {
+  margin: 20px 10px !important;
+}
+
+#info-items-container {
+  margin-top: 10px;
+  min-width: 300px;
+
+  .info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 5px;
+    box-sizing: border-box;
+    width: 100%;
+
+    &.toggle {
+      &:hover {
+        background-color: rgba(0, 0, 0, 0.05);
+      }
+    }
+
+    &:not(:last-of-type) {
+      // border-bottom: 1px solid #c2c2c2;
+    }
+
+    .mat-icon {
+      color: #327b8d;
+      margin-right: 10px;
+      font-size: 24px;
+      width: 24px;
+      height: 24px;
+      line-height: 24px;
+    }
+
+    span.header {
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 24px;
+    }
+
+    span.value {
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 24px;
+    }
+  }
+}
+
+.platex-purchase-row {
+  margin: auto;
+  max-width: 400px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.payment-messages {
+  margin-top: 20px;
+}
+
+.price-breakdown-container {
+  width: 100%;
+  max-width: 750px;
+  margin: auto;
+  padding: 10px 30px;
+}
+
+.top-seller-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.see-more-button {
+  display: block;
+  margin: auto;
+}
+
+@media only screen and (max-width: 1050px) {
+  // #plate_viewer_image {
+  //   height: 50vh;
+  //   max-height: 500px;
+  // }
+
+  #plate_viewer_image,
+  #plate_details {
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 0;
+  }
+
+  #plate_details {
+    min-width: 300px;
+    max-width: 350px;
+  }
+}
+
+/* MOBILE VIEW */
+@media only screen and (max-width: 850px) {
+  .horizontal-section {
+    flex-wrap: wrap;
+
+    .section-fill {
+      width: 100%;
+    }
+  }
+
+  #title-container {
+    &.inline {
+      display: block;
+    }
+
+    &.box-container {
+      display: none;
+    }
+  }
+
+  .detail-content-container {
+    display: block;
+  }
+
+  // #plate_viewer_image {
+  //   min-height: 0;
+  //   max-height: 400px;
+  // }
+
+  #plate_details {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 750px) {
+  // #plate_viewer_image {
+  //   min-height: 0;
+  //   max-height: 250px;
+  // }
+}
+
+@media only screen and (max-width: 650px) {
+  .component-container {
+    margin-top: auto;
+  }
+}

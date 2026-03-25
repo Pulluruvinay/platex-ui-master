@@ -1,0 +1,21 @@
+.order-page-container {
+  text-align: center;
+}
+
+.order-page-container h2 {
+  margin: 0;
+}
+
+.order-confirmation-container {
+  width: 100%;
+  background-color: #e2f2d8;
+  margin: 15px 0;
+}
+
+.order-details {
+  margin: 25px 0;
+}
+
+.order-confirmation-content {
+  padding: 15px 5px;
+}

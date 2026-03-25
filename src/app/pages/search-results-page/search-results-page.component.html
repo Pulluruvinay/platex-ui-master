@@ -1,0 +1,629 @@
+<div class="page">
+  <pla-main-nav-chips></pla-main-nav-chips>
+
+  <div class="content-container extended">
+    <div class="-ps-5 side-container mb-3">
+      <div class="pt-0 position-relative">
+        <pla-side-nav>
+          <div
+            second
+            *ngIf="searchFilters"
+            class="bg-light text-dark p-3 mb-4 border border-1 border-dark"
+          >
+            <pla-side-bar-filters
+              [filters]="filterUpdate"
+              [filtersConfig]="searchFilters"
+            ></pla-side-bar-filters>
+          </div>
+
+          <div *ngIf="false" fourth class="bg-light p-3 text-dark mb-4">
+            <pla-featured-plates
+              [featureType]="npFeatured"
+              [plateSize]="'smaller'"
+              [priceFontSize]="16"
+              [maxCount]="10"
+              [sortBy]="'price'"
+              [plateClass]="'flat shaded'"
+              [showIndex]="true"
+            ></pla-featured-plates>
+          </div>
+        </pla-side-nav>
+      </div>
+    </div>
+    <div class="center-content-container position-relative">
+      <div
+        class="pla_card mobile spacing no-top no-card no-left no-right position-relative py-0"
+      >
+        <!-- CONTENT -->
+
+        <div class="pt-4 px-2">
+          <p class="fs-md-26 fs-mb-24 lh-sm fw-bolder text-center mb-1">
+            SEARCH ANYTHING,<br/>FIND EVERYTHING
+          </p>
+          <p class="lh-sm fw-light fs-md-18 fs-mb-16 text-center mb-2">
+            Search all plates in one place
+          </p>
+        </div>
+
+        <div>
+          <div
+            class="px-0 px-md-2 mt-4 w-100 mx-auto"
+            style="max-width: 1000px"
+          >
+            <div class="px-4 px-md-3">
+              <div class="w-100 mx-auto search-input">
+                <div
+                  class="mb-3 mx-auto rounded-2 overflow-hidden plate-background flat shaded position-relative"
+                >
+                  <div
+                    class="mx-auto d-flex align-items-stretch justify-content-between py-2"
+                  >
+                    <div class="bg-transparent w-100 p-1">
+                      <pla-new-search-input
+                        [defaultInput]="searchCriteria"
+                        [searchTrigger]="searchTrigger"
+                      ></pla-new-search-input>
+                    </div>
+                    <button
+                      (click)="searchTrigger.emit()"
+                      style="max-width: 56px"
+                      class="w-100 fs-md-15 fs-mb-15 btn text-dark d-flex align-items-center justify-content-center px-2 rounded-0 gap-1"
+                    >
+                      <mat-icon data-nosnippet class="">search</mat-icon>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            *ngIf="alternativeOptions && alternativeOptions.length > 0"
+            class="alt-search-options"
+          >
+            <ng-container *ngFor="let option of alternativeOptions">
+              <div (click)="routeToNewSearch(option)" class="alt-search-option">
+                <div class="icon">
+                  <mat-icon data-nosnippet>search</mat-icon>
+                </div>
+                <span>{{ option.term }}</span>
+              </div>
+            </ng-container>
+          </div>
+        </div>
+
+        <!-- ALERT BANNER -->
+        <div
+          class="alert-box-container"
+          *ngIf="false && searchCriteria != null && fetchedAlerts"
+        >
+          <ng-container *ngIf="hasAlert(); else noAlert">
+            <p>
+              <mat-icon data-nosnippet> notifications_active</mat-icon>
+              You have alerts setup for this search.
+              <span class="white-text-button" (click)="addQuickAlert()"
+              >Cancel Alert</span
+              >
+            </p>
+          </ng-container>
+
+          <ng-template #noAlert>
+            <pla-signed-up-content
+              *ngIf="searchCriteria"
+              [showButton]="false"
+              class="d-block w-100"
+              [requesting]="'term alert ' + searchCriteria"
+            >
+              <div lockedContent>
+                <p class="d-block text-center text-white">
+                  <mat-icon data-nosnippet> notifications_none</mat-icon>
+                  <span
+                    class="white-text-button text-white"
+                    (click)="addQuickAlert()"
+                  >Alert Me</span
+                  >
+                  when new "{{ searchCriteria | uppercase }}" plates are added.
+                </p>
+              </div>
+              <div unlockedContent>
+                <p class="text-white">
+                  <mat-icon data-nosnippet> notifications_none</mat-icon>
+                  <span
+                    class="white-text-button text-white"
+                    (click)="addQuickAlert()"
+                  >Alert Me</span
+                  >
+                  when new "{{ searchCriteria | uppercase }}" plates are added.
+                </p>
+              </div>
+            </pla-signed-up-content>
+          </ng-template>
+        </div>
+
+        <div class="hs-spacing"></div>
+
+        <!-- RECENT SEARCHES -->
+        <div
+          class="content-container extended position-relative border-bottom border-1"
+        >
+          <div
+            class="position-absolute"
+            style="top: -54px"
+            id="recent-searches"
+          ></div>
+          <div class="w-100">
+            <pla-user-history
+              [type]="'search'"
+              [title]="'Recent Searches'"
+            ></pla-user-history>
+          </div>
+        </div>
+
+        <!-- <pla-sticky-tabs [config]="stickyLinkConfig" [classes]="'pt-3 pb-3'"></pla-sticky-tabs> -->
+
+        <div
+          class="d-flex justify-content-between align-items-stretch mt-2 bg-white position-sticky start-0 end-0"
+          style="top: 54px; z-index: 1000"
+        >
+          <pla-sticky-tabs
+            class="flex-fill w-100"
+            [config]="stickyLinkConfig"
+            [classes]="'pt-3 pb-3'"
+          >
+            <div
+              extraChips1
+              class="flex-shrink-0 d-flex d-lg-none align-items-center justify-content-center px-3 px-md-3 py-2 rounded-pill hover-interact pointer"
+              [style.background]="'#F1F4F2'"
+              [style.borderColor]="'#F1F4F2'"
+              [style.borderWidth]="
+                stickyLinkConfig.metaData.defaultStyle.borderWidth + 'px'
+              "
+              style="cursor: pointer; border-style: solid"
+              (click)="mobileFilterToggle.emit(true)"
+            >
+              <mat-icon
+                data-nosnippet
+                style="max-height: 14px; line-height: 14px !important"
+                class="my-0 d-block lh-sm text-center text-dark fs-md-20 fs-mb-18"
+                [style.color]="
+                  stickyLinkConfig.metaData.defaultStyle.textColour
+                "
+              >tune
+              </mat-icon
+              >
+            </div>
+          </pla-sticky-tabs>
+          <div class="dd-raw my-3 position-relative me-3 d-none d-lg-block">
+            <div
+              class="flex-shrink-0 px-3 px-md-3 py-2 rounded-pill hover-interact pointer position-relative"
+              [style.background]="'#F1F4F2'"
+              [style.borderColor]="'#F1F4F2'"
+              [style.borderWidth]="
+                stickyLinkConfig.metaData.defaultStyle.borderWidth + 'px'
+              "
+              style="cursor: pointer; border-style: solid"
+              (click)="sortTrigger.emit()"
+            >
+              <div
+                class="d-flex align-items-center justify-content-center gap-2"
+              >
+                <mat-icon
+                  data-nosnippet
+                  style="
+                    max-height: 14px;
+                    line-height: 14px !important;
+                    max-width: 15px;
+                  "
+                  class="my-0 d-block lh-sm text-center text-dark fs-md-20 fs-mb-18"
+                  [style.color]="
+                    stickyLinkConfig.metaData.defaultStyle.textColour
+                  "
+                >swap_vert
+                </mat-icon
+                >
+                Sort
+              </div>
+            </div>
+            <pla-custom-dropdown
+              [containerClass]="
+                'border border-1 shadow rounded-3 overflow-hidden mt-1'
+              "
+              [end]="true"
+              [config]="sortDropdownConfig"
+              [remoteOpen]="sortTrigger"
+              (change)="SortChange($event, 'sortBy')"
+              [raw]="true"
+            ></pla-custom-dropdown>
+          </div>
+        </div>
+
+        <div
+          *ngIf="false"
+          class="position-sticky start-0 end-0 bg-white shadow-sm align-items-center d-block d-lg-none border-bottom border-1"
+          style="z-index: 51; top: 122px"
+        >
+          <div
+            class="d-flex justifty-content-center align-items-stretch flex-row"
+          >
+            <a
+              class="text-decoration-none w-100 d-flex d-lg-none align-items-center justify-content-center gap-2 py-2 text-dark px-2 pointer hover-interact"
+              (click)="filterDrawer.toggle()"
+            >
+              <span>Filter</span>
+              <mat-icon data-nosnippet>tune</mat-icon>
+            </a>
+
+            <div class="flex-fill w-100 d-flex d-lg-none">
+              <pla-custom-dropdown
+                class="d-block w-100"
+                [closedClass]=""
+                [containerClass]=""
+                [openedClass]=""
+                [baseClass]="'border-start border-1'"
+                [optionClass]="
+                  'border-1 border border-top-0 border-start border-end border-bottom rounded-bottom-3 overflow-hidden'
+                "
+                (change)="SortChange($event, 'sortBy')"
+                [config]="sortDropdownConfig"
+              ></pla-custom-dropdown>
+            </div>
+          </div>
+        </div>
+
+        <div
+          *ngIf="false"
+          class="position-relative start-0 end-0 align-items-center d-none d-lg-block"
+        >
+          <div class="d-flex align-items-center justify-content-end pt-3">
+            <div class="w-100" style="max-width: 200px">
+              <pla-custom-dropdown
+                [baseClass]="'bg-white border border-1'"
+                [closedClass]="'rounded-3 border'"
+                [openedClass]="
+                  'rounded-top-3 border-start border-top border-end border-bottom-transparent'
+                "
+                [optionClass]="
+                  'border-1 border border-dark border-start border-end border-bottom rounded-bottom-3 overflow-hidden'
+                "
+                (change)="SortChange($event, 'sortBy')"
+                [config]="sortDropdownConfig"
+              ></pla-custom-dropdown>
+            </div>
+          </div>
+        </div>
+
+        <div class="px-2 mt-2" *ngIf="v3Searching && superSearching">
+          <pla-search-loader
+            [almostComplete]="superSearchComplete"
+          ></pla-search-loader>
+        </div>
+
+        <div class="pt-3" *ngIf="!v3Searching || !superSearching"></div>
+
+        <div class="mt-3 w-100 position-relative">
+          <div
+            class="position-absolute"
+            style="top: -170px"
+            id="section-close-matches"
+          ></div>
+        </div>
+
+        <!-- PERFECT CARD -->
+        <div
+          *ngIf="
+            !perfectSearching &&
+            perfectResults &&
+            perfectResults.registrations.length > 0
+          "
+          class="px-2"
+        >
+          <div
+            class="py-2 rounded-lg content-container extended"
+            style="background: #f2faf8"
+          >
+            <div class="w-100 px-2 px-md-4">
+              <div class="perfect-container">
+                <pla-search-result-table
+                  [filtersChange]="filterChange"
+                  [searchTableType]="'perfect'"
+                  [hideOnEmpty]="true"
+                  [searching]="perfectSearching"
+                  [searchTitle]="searchCriteria"
+                  [searchType]="'PERFECT'"
+                  [resultType]="'PLATE'"
+                  [pluralResultType]="'PLATES'"
+                  [results]="perfectResults"
+                  [resultChange]="perfectResultChange"
+                  [showFilter]="false"
+                  [showSort]="false"
+                  [topResultSet]="true"
+                ></pla-search-result-table>
+              </div>
+            </div>
+          </div>
+
+          <div class="hs-spacing"></div>
+        </div>
+
+        <!-- NEWLY LISTED CARD -->
+        <div
+          *ngIf="newlyListedResults &&
+            newlyListedResults.registrations.length > 0
+          "
+          class="px-2"
+        >
+          <div
+            class="py-2 rounded-lg content-container extended"
+            style="background: #fff7eb"
+          >
+            <div class="w-100 px-2 px-md-4">
+              <div class="perfect-container">
+                <pla-search-result-table
+                  [filtersChange]="filterChange"
+                  [searchTableType]="'newly_listed'"
+                  [hideOnEmpty]="true"
+                  [searchTitle]="searchCriteria"
+                  [searching]="false"
+                  [searchType]="'NEW'"
+                  [resultType]="'PLATE'"
+                  [pluralResultType]="'PLATES'"
+                  [forcedTerm]="searchCriteria"
+                  [results]="newlyListedResults"
+                  [resultChange]="newlyListedResultChange"
+                  [showFilter]="false"
+                  [showSort]="false"
+                  [topResultSet]="true"
+                ></pla-search-result-table>
+              </div>
+            </div>
+          </div>
+
+          <div class="hs-spacing"></div>
+        </div>
+
+        <!-- <pla-page-placement [placement]="ownSimilarPlacement"></pla-page-placement>
+             <div class="hs-spacing"></div> -->
+
+        <div id="close-matches-content">
+          <!-- SUPER + V3 SEARCH CARD -->
+          <div class="content-container extended px-2"
+               *ngIf="v3Searching || superSearching || (combined_main_results && combined_main_results.registrations.length > 0)">
+            <div class="w-100 px-2 px-md-4">
+              <pla-search-result-table
+                [canRank]="true"
+                [filtersChange]="filterChange"
+                [searching]="v3Searching && superSearching"
+                [searchTitle]="searchCriteria"
+                [searchTableType]="'main'"
+                [searchType]="''"
+                [hideOnEmpty]="true"
+                [resultType]="'CLOSE MATCHES'"
+                [pluralResultType]="'CLOSE MATCHES'"
+                [results]="combined_main_results"
+                [forcedTerm]="searchCriteria"
+                [showRatings]="true"
+                [resultChange]="combined_results_change"
+                [topResultSet]="false"
+                [quoteMarks]="combined_main_results && combined_main_results.registrations.length && combined_main_results.id.startsWith('v3_first_combined') ? '`' : '\''"
+              >
+                <div actions>
+                  <!-- spinner -->
+                  <div
+                    *ngIf="(superSearching || v3Searching) && combined_main_results && combined_main_results.registrations.length > 0" class="d-flex d-md-flex align-items-center justify-content-end gap-2">
+                    <div class="spinner-border spinner-border-sm text-dark" role="status">
+                      <span class="visually-hidden">Finding More...</span>
+                    </div>
+                    <p class="my-0 lh-sm fs-md-19 d-none d-md-block">Searching Deeper</p>
+                  </div>
+
+                  <!-- merge -->
+                  <div
+                    *ngIf="(!v3Searching || !superSearching || (combined_main_results && combined_main_results.registrations.length > 0)) && pending_merge">
+                    <div class="d-none d-md-flex align-items-center justify-content-end gap-2">
+                      <p class="my-0 lh-sm fs-md-19">More results found!</p>
+                      <button (click)="MergeResults()" class="platex-border-button rounded-3">Refresh</button>
+                    </div>
+
+                    <div
+                      class="d-flex d-md-none position-absolute top-0 start-0 end-0 bottom-0 w-100 bg-white align-items-center justify-content-end gap-2">
+                      <p class="my-0 lh-sm fs-mb-17">More {{ searchCriteria }} results found!</p>
+                      <button (click)="MergeResults()" class="platex-border-button rounded-3">Refresh</button>
+                    </div>
+                  </div>
+                </div>
+              </pla-search-result-table>
+            </div>
+          </div>
+
+          <div class="hs-spacing"></div>
+        </div>
+
+        <!-- PATTERN CARD -->
+        <div
+          *ngIf="patternResults != null && patternResults.length > 0"
+          class="px-2"
+        >
+          <div
+            class="py-2 rounded-lg content-container extended"
+            style="background: #f2faf8"
+          >
+            <div class="w-100 px-2 px-md-4">
+              <ng-container *ngFor="let patternResult of patternResults">
+                <div *ngIf="patternResult && patternResult.registrations && patternResult.registrations.length > 0">
+                  <div class="pattern-container">
+                    <pla-search-result-table
+                      [searchTableType]="'pattern'"
+                      [hideOnEmpty]="true"
+                      [searching]="false"
+                      [searchTitle]="patternWildcard"
+                      [searchType]="patternResult.id"
+                      [resultType]="'PLATE'"
+                      [pluralResultType]="'PLATES'"
+                      [results]="patternResult"
+                      [showFilter]="false"
+                      [showSort]="false"
+                      [topResultSet]="true"
+                    ></pla-search-result-table>
+                  </div>
+                  <div class="hs-spacing"></div>
+                </div>
+              </ng-container>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="px-2">
+              <pla-page-placement [placement]="howDidWeDo"></pla-page-placement>
+            </div>
+
+            <div class="hs-spacing"></div> -->
+
+        <div class="mt-3 w-100 position-relative">
+          <div
+            class="position-absolute"
+            style="top: -170px"
+            id="section-similar"
+          ></div>
+        </div>
+
+        <div class="content-container extended px-2" id="similar-content">
+          <div class="w-100 px-2 px-md-4">
+            <!-- SYNONYM CARDS -->
+            <ng-container *ngFor="let synonymResult of synonymResults">
+              <div *ngIf="synonymResults">
+                <pla-search-result-table
+                  [searchTableType]="'synonym'"
+                  [searching]="false"
+                  [headerText]="generateSynonymHeaderText(synonymResult)"
+                  [results]="synonymResult.resp"
+                  [showFilter]="false"
+                  [showSort]="false"
+                  [showRatings]="true"
+                  [topResultSet]="false"
+                  [sortOnStart]="false"
+                  [forcedTerm]="generateSynonymHeaderText(synonymResult)"
+                ></pla-search-result-table>
+                <!-- <pla-see-more-button [term]="synonymResult.synonym" [align]="'right'" [padding]="true"></pla-see-more-button> -->
+              </div>
+            </ng-container>
+          </div>
+        </div>
+
+        <div class="hs-spacing"></div>
+
+        <div class="mt-3 w-100 position-relative">
+          <div
+            class="position-absolute"
+            style="top: -170px"
+            id="section-current-lists"
+          ></div>
+        </div>
+
+        <!-- CURRENT EXTENDED CARD -->
+        <div
+          class="content-container extended px-2"
+          *ngIf="currentResults != undefined"
+          id="current-lists-content"
+        >
+          <div class="w-100 px-2 px-md-4">
+            <ng-container *ngFor="let currentResultSet of currentResults">
+              <pla-search-result-table
+                [filtersChange]="filterChange"
+                [searchTableType]="'current_extended'"
+                [hideOnEmpty]="true"
+                [searchTitle]="currentResultSet.id"
+                [searching]="false"
+                [searchType]="''"
+                [resultType]="'PLATE'"
+                [pluralResultType]="'PLATES'"
+                [results]="currentResultSet"
+                [showFilter]="false"
+                [showSort]="false"
+                [paginationPageSize]="5"
+                [forcedTerm]="searchCriteria"
+                [topResultSet]="true"
+              ></pla-search-result-table>
+
+              <div class="hs-spacing"></div>
+            </ng-container>
+          </div>
+        </div>
+
+        <div class="mt-3 w-100 position-relative">
+          <div
+            class="position-absolute"
+            style="top: -170px"
+            id="section-prefix-lists"
+          ></div>
+        </div>
+
+        <!-- PREFIX EXTENDED CARD -->
+        <div
+          class="content-container extended px-2"
+          *ngIf="prefixResults != undefined"
+          id="prefix-lists-content"
+        >
+          <div class="w-100 px-2 px-md-4">
+            <ng-container *ngFor="let prefixResultSet of prefixResults">
+              <pla-search-result-table
+                [filtersChange]="filterChange"
+                [searchTableType]="'prefix_extended'"
+                [hideOnEmpty]="true"
+                [searchTitle]="prefixResultSet.id"
+                [searching]="false"
+                [searchType]="''"
+                [resultType]="'PLATE'"
+                [pluralResultType]="'PLATES'"
+                [results]="prefixResultSet"
+                [showFilter]="false"
+                [showSort]="false"
+                [paginationPageSize]="5"
+                [forcedTerm]="searchCriteria"
+                [topResultSet]="true"
+              ></pla-search-result-table>
+
+              <div class="hs-spacing"></div>
+            </ng-container>
+          </div>
+        </div>
+      </div>
+
+      <!-- BYO CARD -->
+      <div
+        class="pla_card no-card mobile spacing padding"
+        *ngIf="false && byoTerm"
+      >
+        <div>
+          <h2 class="byo-title">Build-Your-Own</h2>
+        </div>
+        <pla-byo-search-page
+          [defaultStyle]="'current'"
+          [breakdowns]="byoTerm"
+          [searchDefault]="true"
+          [inlineSearch]="true"
+        ></pla-byo-search-page>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- OVERLAY PANEL -->
+<!-- (toggled)="searchFilters.emit(this.currentFilters)"  -->
+<pla-footer-popout
+  [name]="'Search page mobile filters'"
+  [opened]="false"
+  [externalToggle]="mobileFilterToggle"
+  [showBorder]="true"
+  [actionText]="'Apply'"
+>
+  <div title class="d-flex align-items-center justify-content-start gap-2">
+    <h4 class="lh-sm fs-md-20">FILTER</h4>
+    <mat-icon data-nosnippet>tune</mat-icon>
+  </div>
+  <pla-side-bar-filters
+    *ngIf="filterUpdate"
+    [showBorders]="true"
+    [location]="'mobile-popup'"
+    [filters]="filterUpdate"
+  ></pla-side-bar-filters>
+</pla-footer-popout>

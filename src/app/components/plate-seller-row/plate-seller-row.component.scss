@@ -1,0 +1,85 @@
+.row-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin: 20px auto;
+  // max-width: 400px;
+  // width: 90%;
+
+  span,
+  p {
+    text-align: left;
+    line-height: 100%;
+  }
+
+  .title {
+    display: block;
+    margin: 0 auto 10px;
+  }
+
+  .price {
+    margin: 10px auto 0;
+  }
+
+  .title-accent {
+    color: #327b8d;
+  }
+
+  .price {
+    font-weight: bold;
+    font-size: 16px;
+  }
+
+  button {
+    margin: auto;
+    display: block;
+  }
+
+  .trust-pilot-details {
+    text-align: left;
+    // margin-right: 20px;
+
+    .title {
+      font-size: 25px;
+    }
+
+    .image-container {
+      cursor: pointer;
+      span {
+        font-size: 11px;
+        color: #2b2b2b;
+        margin: 5px auto 0;
+        display: block;
+        text-decoration: underline;
+      }
+      img {
+        width: 80%;
+        max-width: 140px;
+        display: block;
+        margin-right: auto;
+      }
+    }
+  }
+
+  .right-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-right: 0;
+    button,
+    span {
+      margin-right: 0;
+    }
+  }
+}
+
+@media only screen and (max-width: 630px) {
+  .row-container {
+    .trust-pilot-details {
+      .title {
+        font-size: 18px;
+      }
+    }
+  }
+}

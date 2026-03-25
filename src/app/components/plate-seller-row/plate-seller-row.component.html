@@ -1,0 +1,27 @@
+<div *ngIf="seller">
+  <div class="row-container">
+    <div class="trust-pilot-details result-cell" (click)="openTPLink()">
+      <span class="title"
+        >{{ seller.siteName
+        }}<span class="title-accent">{{ seller.domainSuffix }}</span></span
+      >
+      <div class="image-container">
+        <img src="{{ trustPilotScoreImage() }}" />
+        <span
+          >{{ seller.trustPilotRatingCount | number: "1.0-0" }} reviews on
+          Trustpilot</span
+        >
+      </div>
+    </div>
+    <div class="right-container">
+      <button
+        mat-raised-button
+        (click)="buy(seller.purchaseUrl)"
+        class="turquoise-button"
+      >
+        Buy
+      </button>
+      <span class="price">{{ seller.totalPrice / 100 | currency: "GBP" }}</span>
+    </div>
+  </div>
+</div>

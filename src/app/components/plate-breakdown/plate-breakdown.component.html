@@ -1,0 +1,57 @@
+<div *ngIf="registration">
+  <pla-plate [rawPlate]="registration.formattedRegistration"></pla-plate>
+
+  <p>Sections:</p>
+  <ul class="text-platex-light">
+    <li>
+      Prefix:
+      <span>
+        {{ registration.prefix }} ({{
+          registration.preferredPrefix?.character
+        }}
+        - {{ registration.preferredPrefix?.score }})
+      </span>
+    </li>
+    <li>
+      Term: <span> {{ registration.term }}</span>
+    </li>
+    <li>
+      Suffix:
+      <span>
+        {{ registration.suffix }} ({{
+          registration.preferredSuffix?.character
+        }}
+        - {{ registration.preferredSuffix?.score }})</span
+      >
+    </li>
+  </ul>
+
+  <p>
+    Percentage: <span>{{ registration.percentage }}</span
+    >%
+  </p>
+
+  <p>
+    Stars:
+    <span>{{ registration.stars }}</span>
+  </p>
+
+  <p>
+    Deduction:
+    <span>{{ registration.deduction }}</span>
+  </p>
+
+  <p>Deduction List</p>
+  <ul>
+    <li *ngFor="let deduction of registration.deductionList">
+      <span>{{ deduction }}</span>
+    </li>
+  </ul>
+
+  <p>Compare List</p>
+  <ul>
+    <li *ngFor="let comparison of registration.compareList">
+      <span>{{ comparison }}</span>
+    </li>
+  </ul>
+</div>

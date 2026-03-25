@@ -1,0 +1,39 @@
+.info-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #f2f2f2;
+  margin: 20px auto;
+  padding: 0px 0px 5px;
+
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: #327b8d;
+    span {
+      margin: 0;
+      font-size: 18px;
+    }
+  }
+
+  .value {
+    // font-weight: bold;
+    text-align: right;
+    font-size: 18px;
+  }
+}
+
+.price-total {
+  display: flex;
+  justify-content: flex-end;
+
+  span {
+    font-weight: bold;
+    font-size: 18px;
+  }
+}
+
+.payment-messages {
+  margin: 30px auto;
+}

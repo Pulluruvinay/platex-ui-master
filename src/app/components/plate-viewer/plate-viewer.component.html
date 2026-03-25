@@ -1,0 +1,101 @@
+<div class="plate-viewer-container">
+  <!-- CANVAS -->
+  <div style="display: none" id="smart-plate-viewer-container"></div>
+
+  <!-- PLATE VIEWER -->
+  <div [style.display]="viewMode.mode == 'plate' ? 'flex' : 'none'" style="flex: 1 1 auto">
+    <div class="plate-container">
+      <div style="margin: 20px">
+        <span class="ultra-light">Front Preview</span>
+        <pla-plate [rawPlate]="registration" [white]="true" [xLargePlate]="true" [mobileSmall]="false"
+          [openModal]="false" [showPrice]="false"></pla-plate>
+      </div>
+      <div style="margin: 20px">
+        <span class="ultra-light">Rear Preview</span>
+        <pla-plate [rawPlate]="registration" [white]="false" [xLargePlate]="true" [mobileSmall]="false"
+          [openModal]="false" [showPrice]="false"></pla-plate>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="defaultImage" [style.display]="viewMode.mode == 'car' ? 'block' : 'none'">
+    <!-- SLIDER -->
+    <div class="plate-image-container">
+      <div class="swiper-container">
+        <div class="swiper-nav swiper-prev">
+          <mat-icon data-nosnippet>chevron_left</mat-icon>
+        </div>
+        <swiper [pagination]="true" [navigation]="swiperNavigation" [loop]="false" [enabled]="!loading"
+          [centeredSlides]="true" [slidesPerView]="'auto'" [allowTouchMove]="true" #swiperRef
+          (init)="swiperInit($event)" class="swiper">
+          <!-- SHOW PLATES IN SCROLL -->
+          <ng-container *ngIf="showPlatesInSlide">
+            <ng-template swiperSlide>
+              <div class="plate-container">
+                <div style="margin: 20px auto">
+                  <pla-plate [rawPlate]="registration" [white]="true" [xLargePlate]="true" [mobileSmall]="false"
+                    [openModal]="false" [showPrice]="false"></pla-plate>
+                </div>
+                <div style="margin: 20px auto">
+                  <pla-plate [rawPlate]="registration" [white]="false" [xLargePlate]="true" [mobileSmall]="false"
+                    [openModal]="false" [showPrice]="false"></pla-plate>
+                </div>
+              </div>
+              <div class="plate-age-info" *ngIf="firstIssueDate != ''">
+                <p class="ultra-light">
+                  {{ registration }} can only be assigned to vehicles registered
+                  on or after {{ firstIssueDate }}.
+                </p>
+              </div>
+            </ng-template>
+          </ng-container>
+
+          <!-- PADDING ELEMENT SLIDE -->
+          <ng-container *ngIf="!loadedImages">
+            <ng-template swiperSlide>
+              <img class="image-preview" [src]="defaultImage.image" />
+            </ng-template>
+          </ng-container>
+
+          <!-- CAR IMAGES  -->
+          <ng-container *ngFor="let imageKeyPair of loadedImages">
+            <ng-template swiperSlide>
+              <img class="image-preview" [src]="imageKeyPair.image" />
+            </ng-template>
+          </ng-container>
+        </swiper>
+        <div class="swiper-nav swiper-next">
+          <mat-icon data-nosnippet>chevron_right</mat-icon>
+        </div>
+      </div>
+
+      <!-- FULLSCREEN BUTTON -->
+      <div class="plate-viewer-enlarge">
+        <button mat-mini-fab *ngIf="canOpenFullscreen()" [color]="'white'" (click)="openFullscreen()">
+          <mat-icon data-nosnippet>open_in_full</mat-icon>
+        </button>
+      </div>
+    </div>
+
+    <!-- DROPDOWN SELECTION -->
+    <div>
+      <div class="plate-image-container">
+        <div class="loading-overlay spinner-loader" *ngIf="!loadedImages">
+          <mat-progress-spinner class="spinner cyan" mode="indeterminate" [color]="'#327b8d'"
+            [diameter]="20"></mat-progress-spinner>
+        </div>
+
+        <select class="dropdown-image-select" (change)="imageDropdownChange($event)" [(ngModel)]="selectedImage"
+          [compareWith]="compareFn" [disabled]="!loadedImages">
+          <!-- DEFAULT PLATE OPTION -->
+          <option [value]="'plates'" selected="selected">Plates</option>
+
+          <!-- IMAGE OPTIONS -->
+          <option *ngFor="let imageKeyPair of loadedImages" [value]="imageKeyPair.carName">
+            {{ imageKeyPair.carName }}
+          </option>
+        </select>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,60 @@
+.tag-option-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 10px auto;
+
+  .tag-option {
+    transition-duration: 0s;
+    width: calc(25% - 2px);
+    height: 150px;
+    max-width: 200px;
+    min-width: 125px;
+    cursor: pointer;
+    display: flex;
+    background-color: white;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 1px solid white;
+
+    &:hover {
+      transition-duration: 0.2s;
+      background-blend-mode: luminosity;
+    }
+
+    .detail-container {
+      align-self: flex-end;
+      background-color: rgba(0, 0, 0, 0.7);
+      color: white;
+      width: 100%;
+      span {
+        display: block;
+        text-align: center;
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 750px) {
+  .tag-option-container {
+    .tag-option {
+      width: calc(50% - 2px);
+    }
+  }
+}
+
+@media only screen and (max-width: 300px) {
+  .tag-option-container {
+    .tag-option {
+      width: 100%;
+      height: auto;
+      background-image: none !important;
+      .detail-container {
+        padding: 5px;
+      }
+    }
+  }
+}

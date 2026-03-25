@@ -1,0 +1,38 @@
+.table-container {
+  // margin-top: 30px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th {
+  // color: #327b8d;
+  // color: #767676;
+  color: #000;
+  vertical-align: bottom;
+}
+
+td,
+th {
+  text-align: left;
+  padding: 8px;
+}
+
+tr:not(:first-of-type) {
+  td {
+    padding-bottom: 15px;
+    font-weight: 500;
+  }
+
+  background: linear-gradient(to bottom, rgba(50, 123, 141, 0.05), rgb(245, 245, 245, 0.5) 80%);
+}
+
+tr:not(:last-of-type) {
+  border-bottom: 1px solid #dddddd;
+}
+
+// tr:nth-child(even) {
+//   background-color: #dddddd;
+// }

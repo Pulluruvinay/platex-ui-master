@@ -1,0 +1,173 @@
+{
+  "*": [
+    {
+      "term": "1/1",
+      "definition": "Single number /  single letter (or revese) dateless plates which were issued in 1903.   These registrations are highly sought after and consequently the most expensive to buy!"
+    },
+    {
+      "term": "2/2",
+      "definition": "Two number /  two letter (or revese) dateless plates which were issued in 1903.   While not as expensive as 1/1 registrations they are rarely less than 5 figures!"
+    },
+    {
+      "term": "2/3",
+      "definition": "Dateless registrations including 2 letters and 3 numbers (or reverse)  Issued from 1953 onwards after the 2 letter format began to run out of permutations."
+    }
+  ],
+  "a": [
+    {
+      "term": "Alerts",
+      "definition": "Our notification service that informs the user when a new registration that matches their alert word come to the market. "
+    }
+  ],
+  "b": [],
+  "c": [
+    {
+      "term": "Current or New Style Registration",
+      "definition": "Introduced in 2001 this style consists of a 2 letter (area code) followed by 2 number (year identified) and ending with 3 letters. The numbers change every 6 month with numbers matching the year and the September numbers the year +50."
+    }
+  ],
+  "d": [
+    {
+      "term": "Dateless Registration",
+      "definition": "The first style of registration released in 1903, now referred to as Dateless because unlike all other types lack a date indicator thus suitable to be transferred to any age vehicle."
+    },
+    {
+      "term": "DfT, Department for Transport",
+      "definition": "The government department responsible for DVLA."
+    },
+    {
+      "term": "Donor",
+      "definition": "A donor in refernce to personal number plates is the party who holds entitlement to display a registration and who is required to authorise the transfer after sale of that entitlement to another person.  Once complete they will they will have the right to display the registration. Most usually the donor is usually the seller of a number plate."
+    },
+    {
+      "term": "DVLA",
+      "definition": "Driver and Vehicle Licensing Agency.  This is the government body which holds registers on driver and vehicle information. All registration numbers were/will be originally issued by the DVLA."
+    }
+  ],
+  "e": [
+    {
+      "term": "Entitlement period",
+      "definition": "Shown on the certificate of entitlement (v750) or a retention certificate (v778) - this is the period of time permitting the assignment of a registration number to a vehicle. It is usually twelve months but for a nominal DVLA fee can be extended for a further twelve months close to the time of expiry."
+    }
+  ],
+  "f": [],
+  "g": [],
+  "h": [],
+  "i": [],
+  "j": [],
+  "k": [],
+  "l": [
+    {
+      "term": "Legally Spaced",
+      "definition": "Number plates must properly represent the registration number and legislation prescribes the legal format and spacing of registration plates. The space between each of the characters on the number plate must meet with the spacing requirements laid down by the law.   Characters must not be moved from one block to the other e.g. MR57 ESS must not be displayed as MR5 7ESS. Vehicles with illegally displayed number plates will FAIL the MoT test. The police can also issue fixed penalty fines for illegally displayed number plates. Offenders are liable to a MAXIMUM FINE of £1,000 and in some cases the registration number may be withdrawn."
+    }
+  ],
+  "m": [],
+  "n": [
+    {
+      "term": "Numerical Letters",
+      "definition": "The use of numbers as letters to help form words.   Examples of close matches numerical letters are: A - 4, E - 3, S - 5."
+    },
+    {
+      "term": "Notify",
+      "definition": "Our notification service that informs the user when a particular registration comes to the market. "
+    },
+    {
+      "term": "New Release",
+      "definition": "The issue of new registration by DVLA currently occuring twice a year in March and September."
+    },
+    {
+      "term": "Nominee Name",
+      "definition": "The name specified on the V750/V778 when a registration number is purchased/held on retention. Essentially, it permits the nominee (or purchaser) to assign the personalised registration number to a vehicle. The nominee name must match the name specified in the vehicle registration document (V5) of the recipient vehicle."
+    }
+  ],
+  "o": [],
+  "p": [
+    {
+      "term": "PLATO",
+      "definition": "At the core of all features on the PlateX platform is our proprietary search algorithm PLATO, which can search an entire marketplace of registrations including those offered for resale by 40 dealers, private owners, DVLA Auction and millions of unissued government stock all in a single search. While our users can also help PLATO learn to improve the quality of ranking through the vote Up or Down icons, to ensure that users are guaranteed to be shown the best result, we safeguard the integrity of the PLATO search by not offering any service to improve the ranking of a registration for fees or affiliation."
+    },
+    {
+      "term": "Perfect Plate",
+      "definition": "As part of each search PLATO will also determine whether a Perfect Plate could be achieved defined as an exact mirror of the search term.  In some cases, there can be more than one perfect plate.   As an example, the Perfect Plates for “JAMES” would generate J4MES, JAM3S and JAM35 - all of which would be regarded as a perfect match in the world of registrations."
+    },
+    {
+      "term": "PLATOPEDIA",
+      "definition": "Through an adaptation of the PLATO algorithm we have retrieved a comprehensive list of word plates available.  By inferring the numbers as close match letters numerous words can be made.    PLATO takes this one stage further by referencing a multitude of sources to uncover a huge variety of words.  Along with more common words many results are highly specialised words, so PLATO also retrieves the definitions, and the result is the Platopedia."
+    },
+    {
+      "term": "Personalised Registration",
+      "definition": "A Personalised Registration is both a generic term used to describe registration numbers which has been purchased as oppose to issued.   More specifically used to describe the type of registration which have a personal reference to the owner or vehicle driver such as name, initials or nickname."
+    },
+    {
+      "term": "Prefix Style Registration Plate",
+      "definition": "Format of registrations which ran from 1983 to 2001, being made up of a prefix letter identifying the age, followed by 1-999 and finally three letters. This style folled on from Suffix registrations and is the same format but in reverse."
+    }
+  ],
+  "q": [],
+  "r": [
+    {
+      "term": "Receiver",
+      "definition": "The person to whom entitlement to display a personal registration is transferred."
+    },
+    {
+      "term": "Registered Keeper",
+      "definition": "The person named on the V5C Registration Document - who has the responsible for registering and taxing the vehicle but this does not necessarily mean they are the legal owner of the vehicle."
+    },
+    {
+      "term": "Registration Mark",
+      "definition": "The term used to describe a registration number which is a unique combination of letters and numbers which is a DVLA reference for the vehicle records held by them and the Police."
+    },
+    {
+      "term": "Retention",
+      "definition": "You can apply to take a private (personalised) number off a vehilce if you want to keep the number for later use or assign it directly to another vehicle.   The process of removing the registration is called 'Retention' and the cost is £80.  The donor vehicle's original registration number is usually reassigned to it automatically when you take off the private registraiton.    Where the number is not assigned directly to another vehicle, a V778 Retention Document is issued indicating the registration number held without the need of a vehicle for a period of 10 years."
+    },
+    {
+      "term": "Retention Certificate (V778)",
+      "definition": "The certificate issued by the DVLA when a registration number is retained from a vehicle ready to be assigned to another vehicle."
+    }
+  ],
+  "s": [
+    {
+      "term": "Suffix Style Registration Plate",
+      "definition": "Issued from 1963 to 1983 and made up of 3 letters followed by a 1-999 and finally a suffix letter indicating the year the number plate was issued."
+    }
+  ],
+  "t": [
+    {
+      "term": "Transfer Fee",
+      "definition": "The £80 DfT transfer fee which is paid in advance to retain a registration from a vehicle with nothing further to pay d to assign the number onto the receiving vehicle. There is no DfT charge to renew the Retention Document."
+    }
+  ],
+  "u": [],
+  "v": [
+    {
+      "term": "V10",
+      "definition": "V10 Vehicle License Application form - is used when requiring to relicence a vehicle prior to transferring a registration. "
+    },
+    {
+      "term": "V317",
+      "definition": "The application for to transfer a registraion from one vehicle to anothe or to retention."
+    },
+    {
+      "term": "V62",
+      "definition": "If you are applying to transfer a cherished registration number or retain a cherished registration number, and you only have the V5/2 or V5C/2 portion of your Registration Document, you will need to complete a V62 Application for Registration Certification form, as well as the appropriate certificate."
+    },
+    {
+      "term": "Vehicle Registration Document (or V5 logbook)",
+      "definition": "Often referred to as the Logbook this document assigned to every vehicle indicating the name and address of the registered keeper. "
+    },
+    {
+      "term": "VRO",
+      "definition": "Vehicle Registration Office were the local DVLA offices used to process paperwork.  With the majority of tasks being able to be completed online these offices were closed an operations centralised in Swansea."
+    },
+    {
+      "term": "V750 Certificate of Entitlement",
+      "definition": "The Certificate that retains newly issued registration number until a vehicle is available. The certificate can be renewed only by the person named as \"PURCHASER\". The number can be assigned onto a vehicle registered in the name of either the \"Purchaser\" or the \"nominee\". A \"nominee\" name can also be specified on the Certificate of Entitlement which will allow the registration number to be transferable to a vehicle registered in a name other than the Purchaser."
+    }
+  ],
+  "w": [],
+  "x": [],
+  "y": [],
+  "z": []
+}

@@ -1,0 +1,135 @@
+.glossary-container {
+  display: block;
+  margin: auto;
+
+  .glossary-search {
+    background-color: #f3f3f3;
+    color: black;
+    padding: 0px 10px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .mat-icon {
+      margin-right: 5px;
+    }
+
+    .clear {
+      cursor: pointer;
+      &:hover {
+        opacity: 0.7;
+      }
+    }
+
+    input {
+      appearance: none;
+      -moz-appearance: none;
+      -webkit-appearance: none;
+      -ms-progress-appearance: none;
+
+      padding: 10px;
+      outline: none;
+      border: none;
+      background: none;
+      font-size: 18px;
+      line-height: 100%;
+      display: block;
+      flex: 1 1 auto;
+    }
+  }
+
+  .glossary-content {
+    border-radius: 3px;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+
+    .glossary-letter-container {
+      background-color: #f3f3f3;
+      .glossary-letters {
+        width: 40px;
+
+        .letter {
+          font-size: 18px;
+          text-align: center;
+          padding: 10px;
+          color: #c2c2c2;
+
+          &.active {
+            color: #327b8d;
+            font-size: 28px;
+          }
+
+          &.selected {
+            color: #327b8d;
+            font-size: 28px;
+          }
+
+          &:hover {
+            cursor: pointer;
+            color: #29576a;
+          }
+        }
+      }
+    }
+
+    .glossary-items {
+      flex: 1 1 auto;
+      padding: 10px 0px 10px 30px;
+
+      .letter-section {
+        color: #c2c2c2;
+        margin-bottom: 40px;
+
+        &.active {
+          color: black;
+        }
+
+        .letter {
+          font-size: 25px;
+          // margin-bottom: 10px;
+        }
+
+        .definition {
+          margin-bottom: 10px;
+          // background: #f3f3f3;
+          padding: 5px 0px;
+          border-radius: 3px;
+
+          p {
+            line-height: 100%;
+          }
+          .term {
+            color: #327b8d;
+            text-transform: capitalize;
+            margin-bottom: 6px;
+            font-size: 22px;
+          }
+
+          .def {
+            color: black;
+            margin-bottom: 0;
+            font-size: 15px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .glossary-container {
+    .glossary-search {
+    }
+
+    .glossary-content {
+      .glossary-letters {
+      }
+      .glossary-items {
+      }
+    }
+  }
+}

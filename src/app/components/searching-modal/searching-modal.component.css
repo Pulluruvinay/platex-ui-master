@@ -1,0 +1,35 @@
+.dialog-container {
+  max-width: 450px;
+  background-color: #4e9cb1;
+  border: 1px solid #327b8d;
+  border-radius: 0px 0px 4px 4px;
+}
+
+.padded-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.header-area {
+  background-color: #327b8d;
+  color: white;
+  padding: 10px 20px;
+}
+
+.header-area h2 {
+  font-size: 25px;
+}
+
+.content-area {
+  color: black;
+  border-radius: 0px 0px 4px 4px;
+}
+
+h2,
+p {
+  margin: 0 0 5px;
+}
+
+mat-progress-bar {
+  height: 15px;
+}

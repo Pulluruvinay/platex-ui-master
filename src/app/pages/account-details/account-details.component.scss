@@ -1,0 +1,43 @@
+.user-details-container {
+  padding: 0 10px;
+  box-sizing: border-box;
+  margin: auto;
+  width: 100%;
+}
+
+.form-container {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.form-input-container {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.action-button {
+  margin: 5px 0;
+}
+
+.action-button button {
+  width: 100%;
+}
+
+h3 {
+  font-weight: bold;
+}
+
+.form-input-container mat-form-field {
+  display: block;
+  width: 100%;
+  /* margin: 2px 0; */
+}
+
+@media only screen and (max-width: 630px) {
+  .user-details-container {
+    max-width: 350px;
+    width: 100%;
+  }
+}

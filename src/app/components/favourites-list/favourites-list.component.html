@@ -1,0 +1,57 @@
+<div
+  class="component-container"
+  [ngStyle]="{ 'padding-top': searchVariantEnabled ? '50px' : '0' }"
+>
+  <div>
+    <h2 style="text-align: center">Favourites</h2>
+    <div *ngIf="favourites">
+      <ng-container *ngFor="let favourite of favourites">
+        <div
+          class="favourite-row"
+          [ngClass]="{ 'favourite-row-border': !inline }"
+          (click)="openPlateDetail(favourite)"
+          matRipple
+          [matRippleCentered]="true"
+        >
+          <div class="container">
+            <pla-plate
+              [smallPlate]="true"
+              [white]="true"
+              [noMargin]="inline"
+              [rawPlate]="favourite.formattedRegistration"
+            >
+            </pla-plate>
+            <div class="favourite-detail">
+              <div class="price-cell">
+                <ng-container
+                  *ngIf="
+                    favourite.price &&
+                      favourite.price > 0 &&
+                      favourite.plateOwner > -1;
+                    else noPrice
+                  "
+                >
+                  <span class="price-field">
+                    {{ favourite.price / 100 | currency: "GBP" }}
+                  </span>
+                </ng-container>
+                <ng-template #noPrice>
+                  <p class="price-field">Not Available</p>
+                </ng-template>
+              </div>
+
+              <div
+                class="favourite-cell"
+                [style.padding]="inline ? '0' : '0 15px'"
+              >
+                <span (click)="favouriteRegistration($event, favourite)">
+                  REMOVE
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </ng-container>
+    </div>
+  </div>
+</div>

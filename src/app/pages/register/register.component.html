@@ -1,0 +1,171 @@
+<div class="page">
+  <div class="section page-width page-container">
+    <div>
+      <h1>Create an account</h1>
+      <p>
+        A Platex account gives you access to all our services. It lets you buy
+        and sell registrations, track orders and much more.
+      </p>
+    </div>
+
+    <div class="details-container">
+      <div class="inner-container">
+        <h1>Register</h1>
+        <form class="form-container" [formGroup]="registerForm">
+          <mat-form-field>
+            <input
+              matInput
+              required
+              formControlName="email"
+              placeholder="Email"
+              name="email"
+              type="email"
+            />
+            <mat-error
+              *ngIf="
+                registerForm.controls.email.hasError('email') &&
+                !registerForm.controls.email.hasError('required')
+              "
+            >
+              Please enter a valid email address
+            </mat-error>
+            <mat-error *ngIf="registerForm.controls.email.hasError('required')">
+              Email is <strong>required</strong>
+            </mat-error>
+          </mat-form-field>
+          <mat-form-field>
+            <input
+              matInput
+              required
+              formControlName="firstName"
+              placeholder="First Name"
+              name="first_name"
+              type="text"
+            />
+            <mat-error
+              *ngIf="registerForm.controls.firstName.hasError('required')"
+            >
+              First name is <strong>required</strong>
+            </mat-error>
+          </mat-form-field>
+          <mat-form-field>
+            <input
+              matInput
+              required
+              formControlName="lastName"
+              placeholder="Surname"
+              name="last_name"
+              type="text"
+            />
+            <mat-error
+              *ngIf="registerForm.controls.lastName.hasError('required')"
+            >
+              Surname is <strong>required</strong>
+            </mat-error>
+          </mat-form-field>
+          <mat-form-field>
+            <input
+              matInput
+              required
+              formControlName="password"
+              placeholder="Password"
+              name="password"
+              type="password"
+            />
+            <mat-error
+              *ngIf="registerForm.controls.password.hasError('required')"
+            >
+              Password is <strong>required</strong>
+            </mat-error>
+          </mat-form-field>
+          <mat-form-field>
+            <input
+              matInput
+              required
+              formControlName="passwordRepeat"
+              placeholder="Repeat Password"
+              name="password"
+              type="password"
+            />
+            <mat-error
+              *ngIf="registerForm.controls.passwordRepeat.hasError('required')"
+            >
+              Repeat Password is <strong>required</strong>
+            </mat-error>
+          </mat-form-field>
+        </form>
+
+        <div class="response-errors" *ngIf="registerErrors">
+          <ng-container *ngFor="let error of registerErrors">
+            <p>{{ error }}</p>
+          </ng-container>
+        </div>
+
+        <div *ngIf="!loading" style="width: 90%">
+          <button mat-raised-button color="warn" (click)="register()">
+            Sign Up
+          </button>
+        </div>
+
+        <div *ngIf="!loading" style="margin-top: 20px; width: 90%">
+          <div class="divider-container">
+            <span class="divider-text">OR</span>
+            <div class="divider-line"></div>
+          </div>
+          <!-- Google Sign-In: wrapper clips any extra UI (e.g. One Tap) that would show as a dark block -->
+          <div class="google-signin-wrapper">
+            <div id="g_id_signin_register" class="google-signin-container"></div>
+          </div>
+
+          <!-- Facebook Sign-In Button -->
+          <button class="facebook-signin-button" (click)="facebookLogin()">
+            <svg class="facebook-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+              <path fill="#ffffff" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            Sign up with Facebook
+          </button>
+        </div>
+
+        <div class="loading-container" *ngIf="loading">
+          <mat-progress-spinner class="loading-spinner" color="accent" mode="indeterminate">
+          </mat-progress-spinner>
+        </div>
+      </div>
+
+      <div class="flex-space">
+        <div class="spacer"></div>
+      </div>
+
+      <div class="inner-container" id="info-container">
+        <div class="d-none">
+          <h3>Established since</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et
+            lacus elit. Suspendisse at condimentum leo. Nulla hendrerit et
+            sapien sed laoreet. Praesent diam neque, auctor vel malesuada in,
+            pretium et ligula.
+          </p>
+        </div>
+
+        <div class="d-none">
+          <h3>Secure online transactions</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris et
+            lacus elit. Suspendisse at condimentum leo. Nulla hendrerit et
+            sapien sed laoreet. Praesent diam neque, auctor vel malesuada in,
+            pretium et ligula.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-center">Already have an account?</h3>
+          <div style="width: 100%">
+            <button mat-raised-button color="warn" (click)="login()">
+              Log In
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
